@@ -87878,5 +87878,85 @@
       "size_str": "",
       "size_num": 0
     }
+  },
+  "flint-1.1": {
+    "22c022c4cf91": {
+      "href": "https://ollama.com/library/flint-1.1:latest",
+      "name": "flint-1.1:latest",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "4 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "24GB",
+      "size_num": 24000000000
+    },
+    "6b0c6f02bb3a": {
+      "href": "https://ollama.com/library/flint-1.1:40b-a2b-nvfp4",
+      "name": "flint-1.1:40b-a2b-nvfp4                                                                                  MLX",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "4 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "24GB",
+      "size_num": 24000000000
+    },
+    "30fdf40783d2": {
+      "href": "https://ollama.com/library/flint-1.1:40b-a2b-q4_K_M",
+      "name": "flint-1.1:40b-a2b-q4_K_M",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "4 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "24GB",
+      "size_num": 24000000000
+    },
+    "16e14e9594bd": {
+      "href": "https://ollama.com/library/flint-1.1:40b-a2b-bf16",
+      "name": "flint-1.1:40b-a2b-bf16",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "4 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "80GB",
+      "size_num": 80000000000
+    },
+    "0435d790d3e4": {
+      "href": "https://ollama.com/library/flint-1.1:40b-a2b-gguf-bf16",
+      "name": "flint-1.1:40b-a2b-gguf-bf16",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "14 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "80GB",
+      "size_num": 80000000000
+    },
+    "416c9acf8531": {
+      "href": "https://ollama.com/library/flint-1.1:40b-a2b-mlx-bf16",
+      "name": "flint-1.1:40b-a2b-mlx-bf16                                                                                  MLX",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "15 hours ago",
+      "update_date": "2026-12-02",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "80GB",
+      "size_num": 80000000000
+    }
   }
 }
