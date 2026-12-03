@@ -1,0 +1,20 @@
+{
+  "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+  "capabilities": [
+    "vision",
+    "tools",
+    "thinking",
+    "audio"
+  ],
+  "parameters": [
+    "e4b",
+    "26b"
+  ],
+  "pull_str": "1,481",
+  "pull": 1481,
+  "tag_count": 16,
+  "updated": "16 hours ago",
+  "update_date": "2026-12-03",
+  "link": "https://ollama.com/library/medgemma2",
+  "popularity": 275
+}

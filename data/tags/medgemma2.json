@@ -1,0 +1,226 @@
+{
+  "e1edb68ac54b": {
+    "href": "https://ollama.com/library/medgemma2:latest",
+    "name": "medgemma2:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "6.6GB - 7.5GB",
+    "size_num": 0
+  },
+  "2200e96dd555": {
+    "href": "https://ollama.com/library/medgemma2:26b",
+    "name": "medgemma2:26b",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "18GB - 19GB",
+    "size_num": 0
+  },
+  "af66b3567f8e": {
+    "href": "https://ollama.com/library/medgemma2:e4b-gguf-bf16",
+    "name": "medgemma2:e4b-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "16GB",
+    "size_num": 16000000000
+  },
+  "b9669d4c9e6a": {
+    "href": "https://ollama.com/library/medgemma2:e4b-mlx-bf16",
+    "name": "medgemma2:e4b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "16GB",
+    "size_num": 16000000000
+  },
+  "7002e736bf48": {
+    "href": "https://ollama.com/library/medgemma2:e4b-mxfp8",
+    "name": "medgemma2:e4b-mxfp8                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "11GB",
+    "size_num": 11000000000
+  },
+  "905b7443d11d": {
+    "href": "https://ollama.com/library/medgemma2:e4b-nvfp4",
+    "name": "medgemma2:e4b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "7.5GB",
+    "size_num": 7500000000
+  },
+  "a08adf230cf2": {
+    "href": "https://ollama.com/library/medgemma2:e4b-q4_K_M",
+    "name": "medgemma2:e4b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "6.6GB",
+    "size_num": 6600000000
+  },
+  "9be0f835f727": {
+    "href": "https://ollama.com/library/medgemma2:e4b-q8_0",
+    "name": "medgemma2:e4b-q8_0",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "9.0GB",
+    "size_num": 9000000000
+  },
+  "e29010f6bbae": {
+    "href": "https://ollama.com/library/medgemma2:e4b-bf16",
+    "name": "medgemma2:e4b-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "128K",
+    "context_window_num": 128000,
+    "size_str": "16GB",
+    "size_num": 16000000000
+  },
+  "4f4246b835de": {
+    "href": "https://ollama.com/library/medgemma2:26b-gguf-bf16",
+    "name": "medgemma2:26b-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "52GB",
+    "size_num": 52000000000
+  },
+  "7657897cf2c9": {
+    "href": "https://ollama.com/library/medgemma2:26b-mlx-bf16",
+    "name": "medgemma2:26b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "52GB",
+    "size_num": 52000000000
+  },
+  "501703c1aeee": {
+    "href": "https://ollama.com/library/medgemma2:26b-mxfp8",
+    "name": "medgemma2:26b-mxfp8                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "27GB",
+    "size_num": 27000000000
+  },
+  "b222f051d275": {
+    "href": "https://ollama.com/library/medgemma2:26b-nvfp4",
+    "name": "medgemma2:26b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "18GB",
+    "size_num": 18000000000
+  },
+  "7c9577954411": {
+    "href": "https://ollama.com/library/medgemma2:26b-q4_K_M",
+    "name": "medgemma2:26b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  },
+  "602d076847ed": {
+    "href": "https://ollama.com/library/medgemma2:26b-q8_0",
+    "name": "medgemma2:26b-q8_0",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "28GB",
+    "size_num": 28000000000
+  },
+  "db104a633643": {
+    "href": "https://ollama.com/library/medgemma2:26b-bf16",
+    "name": "medgemma2:26b-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-02",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "52GB",
+    "size_num": 52000000000
+  }
+}
