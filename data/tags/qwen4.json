@@ -1,0 +1,86 @@
+{
+  "459a8d86cc84": {
+    "href": "https://ollama.com/library/qwen4:latest",
+    "name": "qwen4:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "13 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "36GB - 37GB",
+    "size_num": 0
+  },
+  "2590105c1e3f": {
+    "href": "https://ollama.com/library/qwen4:35b-a3b-q4_K_M",
+    "name": "qwen4:35b-a3b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "13 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "37GB",
+    "size_num": 37000000000
+  },
+  "bf3b630c1161": {
+    "href": "https://ollama.com/library/qwen4:35b-a3b-bf16",
+    "name": "qwen4:35b-a3b-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "13 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "114GB",
+    "size_num": 114000000000
+  },
+  "4e15af4fac86": {
+    "href": "https://ollama.com/library/qwen4:35b-a3b-gguf-bf16",
+    "name": "qwen4:35b-a3b-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "13 hours ago",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "114GB",
+    "size_num": 114000000000
+  },
+  "c1783596f440": {
+    "href": "https://ollama.com/library/qwen4:35b-a3b-mlx-bf16",
+    "name": "qwen4:35b-a3b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "114GB",
+    "size_num": 114000000000
+  },
+  "3586b16b4539": {
+    "href": "https://ollama.com/library/qwen4:35b-a3b-nvfp4",
+    "name": "qwen4:35b-a3b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-03",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "36GB",
+    "size_num": 36000000000
+  }
+}
