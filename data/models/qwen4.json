@@ -1,16 +1,16 @@
 {
-  "description": "Qwen4-35B-A3B is a fast, efficient open model from Alibaba, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+  "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
   "capabilities": [
     "vision",
     "tools",
     "thinking"
   ],
   "parameters": [],
-  "pull_str": "28.6K",
-  "pull": 28600,
+  "pull_str": "194K",
+  "pull": 194000,
   "tag_count": 6,
-  "updated": "13 hours ago",
-  "update_date": "2026-12-03",
+  "updated": "yesterday",
+  "update_date": "2026-12-04",
   "link": "https://ollama.com/library/qwen4",
-  "popularity": 269
+  "popularity": 234
 }
