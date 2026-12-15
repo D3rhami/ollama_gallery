@@ -84192,15 +84192,15 @@
     }
   },
   "deepseek-v4.1-flash": {
-    "e87cc371fe0b": {
+    "4b44b876d437": {
       "href": "https://ollama.com/library/deepseek-v4.1-flash:latest",
       "name": "deepseek-v4.1-flash:latest",
       "input_types": [
         "Text",
         "Image"
       ],
-      "updated_str": "2 days ago",
-      "update_date": "2026-12-12",
+      "updated_str": "20 hours ago",
+      "update_date": "2026-12-14",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "511GB",
@@ -84214,7 +84214,35 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-14",
+      "update_date": "2026-11-15",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "",
+      "size_num": 0
+    },
+    "e87cc371fe0b": {
+      "href": "https://ollama.com/library/deepseek-v4.1-flash:763b-a16b-1017-mxfp8",
+      "name": "deepseek-v4.1-flash:763b-a16b-1017-mxfp8                                                                                  MLX",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "4 days ago",
+      "update_date": "2026-12-11",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "511GB",
+      "size_num": 511000000000
+    },
+    "9262fa88970e": {
+      "href": "https://ollama.com/library/deepseek-v4.1-flash:1214-cloud",
+      "name": "deepseek-v4.1-flash:1214-cloud",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "yesterday",
+      "update_date": "2026-12-14",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "",
@@ -85350,12 +85378,25 @@
         "Text",
         "Image"
       ],
-      "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "updated_str": "2 months ago",
+      "update_date": "2026-10-15",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "25GB",
       "size_num": 25000000000
+    },
+    "e5a87d73fe9d": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b",
+      "name": "nemotron-3.5-bolt:e2b",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "4.0GB - 4.1GB",
+      "size_num": 0
     },
     "4354fecbfc04": {
       "href": "https://ollama.com/library/nemotron-3.5-bolt:e4b",
@@ -85365,11 +85406,89 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "7.2GB - 7.9GB",
       "size_num": 0
+    },
+    "b31cf7135135": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-gguf-bf16",
+      "name": "nemotron-3.5-bolt:e2b-gguf-bf16",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "9.3GB",
+      "size_num": 9300000000
+    },
+    "605e2a9a569e": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-mlx-bf16",
+      "name": "nemotron-3.5-bolt:e2b-mlx-bf16                                                                                  MLX",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "9.3GB",
+      "size_num": 9300000000
+    },
+    "e95e9bc8f69d": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-mxfp8",
+      "name": "nemotron-3.5-bolt:e2b-mxfp8                                                                                  MLX",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "4.8GB",
+      "size_num": 4800000000
+    },
+    "d3b5f9ff923e": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-nvfp4",
+      "name": "nemotron-3.5-bolt:e2b-nvfp4                                                                                  MLX",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "4.0GB",
+      "size_num": 4000000000
+    },
+    "36e3bf0e2b70": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-q4_K_M",
+      "name": "nemotron-3.5-bolt:e2b-q4_K_M",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "64K",
+      "context_window_num": 64000,
+      "size_str": "4.1GB",
+      "size_num": 4100000000
+    },
+    "b36830b50f19": {
+      "href": "https://ollama.com/library/nemotron-3.5-bolt:e2b-q8_0",
+      "name": "nemotron-3.5-bolt:e2b-q8_0",
+      "input_types": [
+        "Text"
+      ],
+      "updated_str": "17 hours ago",
+      "update_date": "2026-12-15",
+      "context_window": "128K",
+      "context_window_num": 128000,
+      "size_str": "5.0GB",
+      "size_num": 5000000000
     },
     "49e1dd266141": {
       "href": "https://ollama.com/library/nemotron-3.5-bolt:e4b-mlx-bf16",
@@ -85379,7 +85498,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "17GB",
@@ -85393,7 +85512,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "12GB",
@@ -85407,7 +85526,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "7.2GB",
@@ -85421,7 +85540,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "7.9GB",
@@ -85435,7 +85554,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "9.8GB",
@@ -85449,7 +85568,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-15",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "17GB",
