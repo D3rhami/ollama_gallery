@@ -1,18 +1,4 @@
 {
-  "4b44b876d437": {
-    "href": "https://ollama.com/library/deepseek-v4.1-flash:latest",
-    "name": "deepseek-v4.1-flash:latest",
-    "input_types": [
-      "Text",
-      "Image"
-    ],
-    "updated_str": "20 hours ago",
-    "update_date": "2026-12-14",
-    "context_window": "1M",
-    "context_window_num": 1000000,
-    "size_str": "511GB",
-    "size_num": 511000000000
-  },
   "567966df89fe": {
     "href": "https://ollama.com/library/deepseek-v4.1-flash:cloud",
     "name": "deepseek-v4.1-flash:cloud",
@@ -20,8 +6,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "1 month ago",
-    "update_date": "2026-11-15",
+    "updated_str": "2 months ago",
+    "update_date": "2026-10-16",
     "context_window": "1M",
     "context_window_num": 1000000,
     "size_str": "",
@@ -35,7 +21,21 @@
       "Image"
     ],
     "updated_str": "4 days ago",
-    "update_date": "2026-12-11",
+    "update_date": "2026-12-12",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "511GB",
+    "size_num": 511000000000
+  },
+  "4b44b876d437": {
+    "href": "https://ollama.com/library/deepseek-v4.1-flash:763b-a16b-1214-mxfp8",
+    "name": "deepseek-v4.1-flash:763b-a16b-1214-mxfp8                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-15",
     "context_window": "1M",
     "context_window_num": 1000000,
     "size_str": "511GB",
@@ -49,7 +49,7 @@
       "Image"
     ],
     "updated_str": "yesterday",
-    "update_date": "2026-12-14",
+    "update_date": "2026-12-15",
     "context_window": "1M",
     "context_window_num": 1000000,
     "size_str": "",

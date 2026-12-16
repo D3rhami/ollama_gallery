@@ -83704,19 +83704,19 @@
     }
   },
   "qwen3.8": {
-    "e118e4d12a70": {
+    "ef5241626449": {
       "href": "https://ollama.com/library/qwen3.8:latest",
       "name": "qwen3.8:latest",
       "input_types": [
         "Text",
         "Image"
       ],
-      "updated_str": "2 months ago",
-      "update_date": "2026-10-11",
+      "updated_str": "16 hours ago",
+      "update_date": "2026-12-15",
       "context_window": "256K",
       "context_window_num": 256000,
-      "size_str": "18GB",
-      "size_num": 18000000000
+      "size_str": "18GB - 19GB",
+      "size_num": 0
     },
     "101561134c01": {
       "href": "https://ollama.com/library/qwen3.8:27b-dflash2-nvfp4",
@@ -83726,25 +83726,11 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-04",
+      "update_date": "2026-12-09",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "19GB",
       "size_num": 19000000000
-    },
-    "5642e97495e1": {
-      "href": "https://ollama.com/library/qwen3.8:27b-mlx",
-      "name": "qwen3.8:27b-mlx                                                                                  MLX",
-      "input_types": [
-        "Text",
-        "Image"
-      ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
-      "context_window": "256K",
-      "context_window_num": 256000,
-      "size_str": "18GB",
-      "size_num": 18000000000
     },
     "65e5e1c72d2d": {
       "href": "https://ollama.com/library/qwen3.8:27b-mlx-bf16",
@@ -83753,8 +83739,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "56GB",
@@ -83767,8 +83753,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "18GB",
@@ -83781,8 +83767,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "30GB",
@@ -83795,8 +83781,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "56GB",
@@ -83810,11 +83796,25 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-11",
+      "update_date": "2026-11-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "30GB",
       "size_num": 30000000000
+    },
+    "5642e97495e1": {
+      "href": "https://ollama.com/library/qwen3.8:27b-nvfp4",
+      "name": "qwen3.8:27b-nvfp4                                                                                  MLX",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "18GB",
+      "size_num": 18000000000
     },
     "25b843619e94": {
       "href": "https://ollama.com/library/qwen3.8:27b-q4_K_M",
@@ -83823,8 +83823,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "18GB",
@@ -83837,8 +83837,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "30GB",
@@ -83851,8 +83851,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "3 months ago",
-      "update_date": "2026-09-11",
+      "updated_str": "4 months ago",
+      "update_date": "2026-08-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "56GB",
@@ -84192,20 +84192,6 @@
     }
   },
   "deepseek-v4.1-flash": {
-    "4b44b876d437": {
-      "href": "https://ollama.com/library/deepseek-v4.1-flash:latest",
-      "name": "deepseek-v4.1-flash:latest",
-      "input_types": [
-        "Text",
-        "Image"
-      ],
-      "updated_str": "20 hours ago",
-      "update_date": "2026-12-14",
-      "context_window": "1M",
-      "context_window_num": 1000000,
-      "size_str": "511GB",
-      "size_num": 511000000000
-    },
     "567966df89fe": {
       "href": "https://ollama.com/library/deepseek-v4.1-flash:cloud",
       "name": "deepseek-v4.1-flash:cloud",
@@ -84213,8 +84199,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "updated_str": "2 months ago",
+      "update_date": "2026-10-16",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "",
@@ -84228,7 +84214,21 @@
         "Image"
       ],
       "updated_str": "4 days ago",
-      "update_date": "2026-12-11",
+      "update_date": "2026-12-12",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "511GB",
+      "size_num": 511000000000
+    },
+    "4b44b876d437": {
+      "href": "https://ollama.com/library/deepseek-v4.1-flash:763b-a16b-1214-mxfp8",
+      "name": "deepseek-v4.1-flash:763b-a16b-1214-mxfp8                                                                                  MLX",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "yesterday",
+      "update_date": "2026-12-15",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "511GB",
@@ -84242,7 +84242,7 @@
         "Image"
       ],
       "updated_str": "yesterday",
-      "update_date": "2026-12-14",
+      "update_date": "2026-12-15",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "",
@@ -85379,7 +85379,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-15",
+      "update_date": "2026-10-16",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "25GB",
@@ -85391,7 +85391,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85406,7 +85406,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "7.2GB - 7.9GB",
@@ -85418,7 +85418,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85431,7 +85431,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85444,7 +85444,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85457,7 +85457,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85470,7 +85470,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "64K",
       "context_window_num": 64000,
@@ -85483,7 +85483,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "17 hours ago",
+      "updated_str": "yesterday",
       "update_date": "2026-12-15",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -85498,7 +85498,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "17GB",
@@ -85512,7 +85512,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "12GB",
@@ -85526,7 +85526,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "64K",
       "context_window_num": 64000,
       "size_str": "7.2GB",
@@ -85540,7 +85540,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "7.9GB",
@@ -85554,7 +85554,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "9.8GB",
@@ -85568,7 +85568,7 @@
         "Image"
       ],
       "updated_str": "1 month ago",
-      "update_date": "2026-11-15",
+      "update_date": "2026-11-16",
       "context_window": "128K",
       "context_window_num": 128000,
       "size_str": "17GB",
@@ -87953,15 +87953,15 @@
     }
   },
   "inkling-2-mini": {
-    "6a6349e358df": {
+    "db8beafa411a": {
       "href": "https://ollama.com/library/inkling-2-mini:latest",
       "name": "inkling-2-mini:latest",
       "input_types": [
         "Text",
         "Image"
       ],
-      "updated_str": "1 week ago",
-      "update_date": "2026-12-04",
+      "updated_str": "16 hours ago",
+      "update_date": "2026-12-15",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "19GB - 20GB",
@@ -87974,8 +87974,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "6 days ago",
-      "update_date": "2026-12-05",
+      "updated_str": "1 week ago",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "20GB",
@@ -87988,8 +87988,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "2 weeks ago",
-      "update_date": "2026-11-27",
+      "updated_str": "3 weeks ago",
+      "update_date": "2026-11-25",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "20GB",
@@ -88002,8 +88002,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "1 week ago",
-      "update_date": "2026-12-04",
+      "updated_str": "2 weeks ago",
+      "update_date": "2026-12-02",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "19GB",
@@ -88422,19 +88422,19 @@
     }
   },
   "qwen4": {
-    "459a8d86cc84": {
+    "38658790d3d7": {
       "href": "https://ollama.com/library/qwen4:latest",
       "name": "qwen4:latest",
       "input_types": [
         "Text",
         "Image"
       ],
-      "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "updated_str": "16 hours ago",
+      "update_date": "2026-12-15",
       "context_window": "1M",
       "context_window_num": 1000000,
-      "size_str": "36GB - 37GB",
-      "size_num": 0
+      "size_str": "37GB",
+      "size_num": 37000000000
     },
     "43527c09f44f": {
       "href": "https://ollama.com/library/qwen4:35b-a3b-dflash2-nvfp4",
@@ -88443,7 +88443,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "2 days ago",
+      "updated_str": "4 days ago",
       "update_date": "2026-12-12",
       "context_window": "1M",
       "context_window_num": 1000000,
@@ -88458,7 +88458,7 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "37GB",
@@ -88472,7 +88472,7 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "114GB",
@@ -88486,7 +88486,7 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "114GB",
@@ -88500,7 +88500,7 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "114GB",
@@ -88514,7 +88514,7 @@
         "Image"
       ],
       "updated_str": "1 week ago",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-09",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "36GB",

@@ -1,17 +1,17 @@
 {
-  "e118e4d12a70": {
+  "ef5241626449": {
     "href": "https://ollama.com/library/qwen3.8:latest",
     "name": "qwen3.8:latest",
     "input_types": [
       "Text",
       "Image"
     ],
-    "updated_str": "2 months ago",
-    "update_date": "2026-10-11",
+    "updated_str": "16 hours ago",
+    "update_date": "2026-12-15",
     "context_window": "256K",
     "context_window_num": 256000,
-    "size_str": "18GB",
-    "size_num": 18000000000
+    "size_str": "18GB - 19GB",
+    "size_num": 0
   },
   "101561134c01": {
     "href": "https://ollama.com/library/qwen3.8:27b-dflash2-nvfp4",
@@ -21,25 +21,11 @@
       "Image"
     ],
     "updated_str": "1 week ago",
-    "update_date": "2026-12-04",
+    "update_date": "2026-12-09",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "19GB",
     "size_num": 19000000000
-  },
-  "5642e97495e1": {
-    "href": "https://ollama.com/library/qwen3.8:27b-mlx",
-    "name": "qwen3.8:27b-mlx                                                                                  MLX",
-    "input_types": [
-      "Text",
-      "Image"
-    ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
-    "context_window": "256K",
-    "context_window_num": 256000,
-    "size_str": "18GB",
-    "size_num": 18000000000
   },
   "65e5e1c72d2d": {
     "href": "https://ollama.com/library/qwen3.8:27b-mlx-bf16",
@@ -48,8 +34,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "56GB",
@@ -62,8 +48,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "18GB",
@@ -76,8 +62,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "30GB",
@@ -90,8 +76,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "56GB",
@@ -105,11 +91,25 @@
       "Image"
     ],
     "updated_str": "1 month ago",
-    "update_date": "2026-11-11",
+    "update_date": "2026-11-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "30GB",
     "size_num": 30000000000
+  },
+  "5642e97495e1": {
+    "href": "https://ollama.com/library/qwen3.8:27b-nvfp4",
+    "name": "qwen3.8:27b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "18GB",
+    "size_num": 18000000000
   },
   "25b843619e94": {
     "href": "https://ollama.com/library/qwen3.8:27b-q4_K_M",
@@ -118,8 +118,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "18GB",
@@ -132,8 +132,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "30GB",
@@ -146,8 +146,8 @@
       "Text",
       "Image"
     ],
-    "updated_str": "3 months ago",
-    "update_date": "2026-09-11",
+    "updated_str": "4 months ago",
+    "update_date": "2026-08-16",
     "context_window": "256K",
     "context_window_num": 256000,
     "size_str": "56GB",
