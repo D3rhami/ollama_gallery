@@ -1,0 +1,16 @@
+{
+  "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+  "capabilities": [
+    "decision"
+  ],
+  "parameters": [
+    "8b"
+  ],
+  "pull_str": "1,300",
+  "pull": 1300,
+  "tag_count": 5,
+  "updated": "9 hours ago",
+  "update_date": "2026-12-16",
+  "link": "https://ollama.com/library/nemotron-3.5-decision",
+  "popularity": 279
+}

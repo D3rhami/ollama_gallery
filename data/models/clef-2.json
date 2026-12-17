@@ -1,0 +1,15 @@
+{
+  "description": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+  "capabilities": [
+    "vision",
+    "decision"
+  ],
+  "parameters": [],
+  "pull_str": "98",
+  "pull": 98,
+  "tag_count": "5",
+  "updated": "4 days ago",
+  "update_date": "2026-12-13",
+  "link": "https://ollama.com/library/clef-2",
+  "popularity": 281
+}

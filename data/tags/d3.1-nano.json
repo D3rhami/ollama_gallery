@@ -1,0 +1,30 @@
+{
+  "72996318cf8b": {
+    "href": "https://ollama.com/library/d3.1-nano:latest",
+    "name": "d3.1-nano:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-15",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "2.6GB",
+    "size_num": 2600000000
+  },
+  "d0226fee84c8": {
+    "href": "https://ollama.com/library/d3.1-nano:2b-mlx-bf16",
+    "name": "d3.1-nano:2b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-15",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "4.4GB",
+    "size_num": 4400000000
+  }
+}
