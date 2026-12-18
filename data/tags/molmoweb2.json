@@ -1,0 +1,282 @@
+{
+  "518725b1b8b0": {
+    "href": "https://ollama.com/library/molmoweb2:latest",
+    "name": "molmoweb2:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "4 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "3.4GB - 4.4GB",
+    "size_num": 0
+  },
+  "c249d9b5a6d5": {
+    "href": "https://ollama.com/library/molmoweb2:2b",
+    "name": "molmoweb2:2b",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "5 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "2.0GB - 2.6GB",
+    "size_num": 0
+  },
+  "86d3caf80b37": {
+    "href": "https://ollama.com/library/molmoweb2:9b",
+    "name": "molmoweb2:9b",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "4 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "6.6GB - 9.8GB",
+    "size_num": 0
+  },
+  "5841c94f5ce4": {
+    "href": "https://ollama.com/library/molmoweb2:27b",
+    "name": "molmoweb2:27b",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "4 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "18GB - 23GB",
+    "size_num": 0
+  },
+  "b3636cb133b4": {
+    "href": "https://ollama.com/library/molmoweb2:2b-ggml-bf16",
+    "name": "molmoweb2:2b-ggml-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "4.4GB",
+    "size_num": 4400000000
+  },
+  "8642a618c9c2": {
+    "href": "https://ollama.com/library/molmoweb2:2b-mlx-bf16",
+    "name": "molmoweb2:2b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "4.4GB",
+    "size_num": 4400000000
+  },
+  "65500feaffc9": {
+    "href": "https://ollama.com/library/molmoweb2:2b-nvfp4",
+    "name": "molmoweb2:2b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "2.6GB",
+    "size_num": 2600000000
+  },
+  "e1db10921840": {
+    "href": "https://ollama.com/library/molmoweb2:2b-q4_K_M",
+    "name": "molmoweb2:2b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "2.0GB",
+    "size_num": 2000000000
+  },
+  "cc46d82d43c3": {
+    "href": "https://ollama.com/library/molmoweb2:4b-ggml-bf16",
+    "name": "molmoweb2:4b-ggml-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "9.1GB",
+    "size_num": 9100000000
+  },
+  "1946fadfead1": {
+    "href": "https://ollama.com/library/molmoweb2:4b-mlx-bf16",
+    "name": "molmoweb2:4b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "9.1GB",
+    "size_num": 9100000000
+  },
+  "c5a9c7c446ad": {
+    "href": "https://ollama.com/library/molmoweb2:4b-nvfp4",
+    "name": "molmoweb2:4b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "4.4GB",
+    "size_num": 4400000000
+  },
+  "3931c5c53781": {
+    "href": "https://ollama.com/library/molmoweb2:4b-q4_K_M",
+    "name": "molmoweb2:4b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "3.4GB",
+    "size_num": 3400000000
+  },
+  "f9df615b892e": {
+    "href": "https://ollama.com/library/molmoweb2:9b-ggml-bf16",
+    "name": "molmoweb2:9b-ggml-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  },
+  "2d1acc7c03c1": {
+    "href": "https://ollama.com/library/molmoweb2:9b-mlx-bf16",
+    "name": "molmoweb2:9b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  },
+  "7583e0fd774f": {
+    "href": "https://ollama.com/library/molmoweb2:9b-nvfp4",
+    "name": "molmoweb2:9b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "9.8GB",
+    "size_num": 9800000000
+  },
+  "425aa6638800": {
+    "href": "https://ollama.com/library/molmoweb2:9b-q4_K_M",
+    "name": "molmoweb2:9b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "6.6GB",
+    "size_num": 6600000000
+  },
+  "ccc640ff7d0b": {
+    "href": "https://ollama.com/library/molmoweb2:27b-ggml-bf16",
+    "name": "molmoweb2:27b-ggml-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "55GB",
+    "size_num": 55000000000
+  },
+  "8246d8e8dd9a": {
+    "href": "https://ollama.com/library/molmoweb2:27b-mlx-bf16",
+    "name": "molmoweb2:27b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "55GB",
+    "size_num": 55000000000
+  },
+  "6129698b2839": {
+    "href": "https://ollama.com/library/molmoweb2:27b-nvfp4",
+    "name": "molmoweb2:27b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "23GB",
+    "size_num": 23000000000
+  },
+  "9fb5aa7b1d14": {
+    "href": "https://ollama.com/library/molmoweb2:27b-q4_K_M",
+    "name": "molmoweb2:27b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-17",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "18GB",
+    "size_num": 18000000000
+  }
+}

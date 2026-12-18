@@ -1,0 +1,114 @@
+{
+  "fb2b0a3d6a65": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:latest",
+    "name": "embeddinggemma-biomed:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.3GB - 1.4GB",
+    "size_num": 0
+  },
+  "b70554daaee4": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-gguf-bf16",
+    "name": "embeddinggemma-biomed:740m-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.5GB",
+    "size_num": 1500000000
+  },
+  "1d618c362c17": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-mlx-bf16",
+    "name": "embeddinggemma-biomed:740m-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.5GB",
+    "size_num": 1500000000
+  },
+  "e32f41e0d067": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-mxfp8",
+    "name": "embeddinggemma-biomed:740m-mxfp8                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.4GB",
+    "size_num": 1400000000
+  },
+  "a8c2aecc2a17": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-nvfp4",
+    "name": "embeddinggemma-biomed:740m-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.3GB",
+    "size_num": 1300000000
+  },
+  "993be9010fc2": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-q4_K_M",
+    "name": "embeddinggemma-biomed:740m-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.2GB",
+    "size_num": 1200000000
+  },
+  "20fbc9799a5a": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-q8_0",
+    "name": "embeddinggemma-biomed:740m-q8_0",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.3GB",
+    "size_num": 1300000000
+  },
+  "95eb2f641316": {
+    "href": "https://ollama.com/library/embeddinggemma-biomed:740m-bf16",
+    "name": "embeddinggemma-biomed:740m-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "2 days ago",
+    "update_date": "2026-12-16",
+    "context_window": "256K",
+    "context_window_num": 256000,
+    "size_str": "1.5GB",
+    "size_num": 1500000000
+  }
+}

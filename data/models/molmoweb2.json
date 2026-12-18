@@ -1,0 +1,19 @@
+{
+  "description": "Ai2's open browser agents, in four sizes from 2B to 27B, that complete tasks on websites by reading screenshots.",
+  "capabilities": [
+    "vision"
+  ],
+  "parameters": [
+    "2b",
+    "4b",
+    "9b",
+    "27b"
+  ],
+  "pull_str": "773",
+  "pull": 773,
+  "tag_count": 20,
+  "updated": "4 hours ago",
+  "update_date": "2026-12-17",
+  "link": "https://ollama.com/library/molmoweb2",
+  "popularity": 283
+}

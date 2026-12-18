@@ -1,5 +1,5 @@
 {
-  "description": "A 2.2B decision model from the vLLM Semantic Router team that answers multiple-choice, yes-or-no and rating questions about text and images.",
+  "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
   "capabilities": [
     "vision",
     "decision"
@@ -7,11 +7,11 @@
   "parameters": [
     "2b"
   ],
-  "pull_str": "105",
-  "pull": 105,
-  "tag_count": 2,
-  "updated": "2 days ago",
+  "pull_str": "1,852",
+  "pull": 1852,
+  "tag_count": "4",
+  "updated": "3 days ago",
   "update_date": "2026-12-15",
   "link": "https://ollama.com/library/d3.1-nano",
-  "popularity": 280
+  "popularity": 281
 }

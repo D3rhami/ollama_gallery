@@ -1,0 +1,100 @@
+{
+  "685d78e09e65": {
+    "href": "https://ollama.com/library/clef-2:latest",
+    "name": "clef-2:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "10 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "34GB - 35GB",
+    "size_num": 0
+  },
+  "6dd7429557bd": {
+    "href": "https://ollama.com/library/clef-2:cloud",
+    "name": "clef-2:cloud",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "6 days ago",
+    "update_date": "2026-12-12",
+    "context_window": "64K",
+    "context_window_num": 64000,
+    "size_str": "",
+    "size_num": 0
+  },
+  "513eef2f6e44": {
+    "href": "https://ollama.com/library/clef-2:35b-a3b-q4_K_M",
+    "name": "clef-2:35b-a3b-q4_K_M",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "10 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "34GB",
+    "size_num": 34000000000
+  },
+  "6b769e804ec1": {
+    "href": "https://ollama.com/library/clef-2:35b-a3b-bf16",
+    "name": "clef-2:35b-a3b-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "10 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "112GB - 114GB",
+    "size_num": 0
+  },
+  "119ba881d9fc": {
+    "href": "https://ollama.com/library/clef-2:35b-a3b-gguf-bf16",
+    "name": "clef-2:35b-a3b-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "10 hours ago",
+    "update_date": "2026-12-17",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "112GB",
+    "size_num": 112000000000
+  },
+  "3bf26b2e5ae0": {
+    "href": "https://ollama.com/library/clef-2:35b-a3b-mlx-bf16",
+    "name": "clef-2:35b-a3b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "5 days ago",
+    "update_date": "2026-12-13",
+    "context_window": "64K",
+    "context_window_num": 64000,
+    "size_str": "114GB",
+    "size_num": 114000000000
+  },
+  "c25b63361b42": {
+    "href": "https://ollama.com/library/clef-2:35b-a3b-nvfp4",
+    "name": "clef-2:35b-a3b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "5 days ago",
+    "update_date": "2026-12-13",
+    "context_window": "64K",
+    "context_window_num": 64000,
+    "size_str": "35GB",
+    "size_num": 35000000000
+  }
+}
