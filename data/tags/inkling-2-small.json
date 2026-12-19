@@ -1,4 +1,18 @@
 {
+  "bdd041698a3c": {
+    "href": "https://ollama.com/library/inkling-2-small:latest",
+    "name": "inkling-2-small:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "3 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "394GB - 397GB",
+    "size_num": 0
+  },
   "7eaf7c8880a5": {
     "href": "https://ollama.com/library/inkling-2-small:cloud",
     "name": "inkling-2-small:cloud",
@@ -6,11 +20,39 @@
       "Text",
       "Image"
     ],
-    "updated_str": "4 weeks ago",
-    "update_date": "2026-11-13",
+    "updated_str": "1 month ago",
+    "update_date": "2026-11-19",
     "context_window": "1M",
     "context_window_num": 1000000,
     "size_str": "",
     "size_num": 0
+  },
+  "19f7c01c67a1": {
+    "href": "https://ollama.com/library/inkling-2-small:594b-a17b-gguf-nvfp4",
+    "name": "inkling-2-small:594b-a17b-gguf-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "3 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "397GB",
+    "size_num": 397000000000
+  },
+  "a669868085c1": {
+    "href": "https://ollama.com/library/inkling-2-small:594b-a17b-nvfp4",
+    "name": "inkling-2-small:594b-a17b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "4 hours ago",
+    "update_date": "2026-12-18",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "394GB",
+    "size_num": 394000000000
   }
 }

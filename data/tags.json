@@ -87937,6 +87937,20 @@
     }
   },
   "inkling-2-small": {
+    "bdd041698a3c": {
+      "href": "https://ollama.com/library/inkling-2-small:latest",
+      "name": "inkling-2-small:latest",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "3 hours ago",
+      "update_date": "2026-12-19",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "394GB - 397GB",
+      "size_num": 0
+    },
     "7eaf7c8880a5": {
       "href": "https://ollama.com/library/inkling-2-small:cloud",
       "name": "inkling-2-small:cloud",
@@ -87944,12 +87958,40 @@
         "Text",
         "Image"
       ],
-      "updated_str": "4 weeks ago",
-      "update_date": "2026-11-13",
+      "updated_str": "1 month ago",
+      "update_date": "2026-11-19",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "",
       "size_num": 0
+    },
+    "19f7c01c67a1": {
+      "href": "https://ollama.com/library/inkling-2-small:594b-a17b-gguf-nvfp4",
+      "name": "inkling-2-small:594b-a17b-gguf-nvfp4                                                                                  MLX",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "3 hours ago",
+      "update_date": "2026-12-19",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "397GB",
+      "size_num": 397000000000
+    },
+    "a669868085c1": {
+      "href": "https://ollama.com/library/inkling-2-small:594b-a17b-nvfp4",
+      "name": "inkling-2-small:594b-a17b-nvfp4                                                                                  MLX",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "4 hours ago",
+      "update_date": "2026-12-18",
+      "context_window": "1M",
+      "context_window_num": 1000000,
+      "size_str": "394GB",
+      "size_num": 394000000000
     }
   },
   "inkling-2-mini": {
@@ -88558,7 +88600,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "2 days ago",
+      "updated_str": "3 days ago",
       "update_date": "2026-12-16",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -88571,7 +88613,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -88584,7 +88626,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -88597,7 +88639,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "2 days ago",
+      "updated_str": "3 days ago",
       "update_date": "2026-12-16",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -88610,7 +88652,7 @@
       "input_types": [
         "Text"
       ],
-      "updated_str": "2 days ago",
+      "updated_str": "3 days ago",
       "update_date": "2026-12-16",
       "context_window": "128K",
       "context_window_num": 128000,
@@ -88626,8 +88668,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "10 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "34GB - 35GB",
@@ -88640,7 +88682,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "6 days ago",
+      "updated_str": "1 week ago",
       "update_date": "2026-12-12",
       "context_window": "64K",
       "context_window_num": 64000,
@@ -88654,8 +88696,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "10 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "34GB",
@@ -88668,8 +88710,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "10 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "112GB - 114GB",
@@ -88682,8 +88724,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "10 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "112GB",
@@ -88696,7 +88738,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "5 days ago",
+      "updated_str": "6 days ago",
       "update_date": "2026-12-13",
       "context_window": "64K",
       "context_window_num": 64000,
@@ -88710,7 +88752,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "5 days ago",
+      "updated_str": "6 days ago",
       "update_date": "2026-12-13",
       "context_window": "64K",
       "context_window_num": 64000,
@@ -88840,8 +88882,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "4 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "3.4GB - 4.4GB",
@@ -88854,8 +88896,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "5 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "2.0GB - 2.6GB",
@@ -88868,8 +88910,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "4 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "6.6GB - 9.8GB",
@@ -88882,8 +88924,8 @@
         "Text",
         "Image"
       ],
-      "updated_str": "4 hours ago",
-      "update_date": "2026-12-17",
+      "updated_str": "yesterday",
+      "update_date": "2026-12-18",
       "context_window": "256K",
       "context_window_num": 256000,
       "size_str": "18GB - 23GB",
@@ -88896,7 +88938,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88910,7 +88952,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88924,7 +88966,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88938,7 +88980,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88952,7 +88994,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88966,7 +89008,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88980,7 +89022,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -88994,7 +89036,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89008,7 +89050,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89022,7 +89064,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89036,7 +89078,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89050,7 +89092,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89064,7 +89106,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89078,7 +89120,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89092,7 +89134,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
@@ -89106,7 +89148,7 @@
         "Text",
         "Image"
       ],
-      "updated_str": "yesterday",
+      "updated_str": "2 days ago",
       "update_date": "2026-12-17",
       "context_window": "256K",
       "context_window_num": 256000,
