@@ -1,0 +1,15 @@
+{
+  "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+  "capabilities": [
+    "tools",
+    "thinking"
+  ],
+  "parameters": [],
+  "pull_str": "740",
+  "pull": 740,
+  "tag_count": 6,
+  "updated": "yesterday",
+  "update_date": "2026-12-19",
+  "link": "https://ollama.com/library/mistral-5-flash",
+  "popularity": 286
+}

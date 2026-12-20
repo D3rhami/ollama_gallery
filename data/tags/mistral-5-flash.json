@@ -1,0 +1,80 @@
+{
+  "78510d5c33ae": {
+    "href": "https://ollama.com/library/mistral-5-flash:latest",
+    "name": "mistral-5-flash:latest",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "232GB - 234GB",
+    "size_num": 0
+  },
+  "5b4367e00597": {
+    "href": "https://ollama.com/library/mistral-5-flash:422b-a24b-bf16",
+    "name": "mistral-5-flash:422b-a24b-bf16",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "255GB",
+    "size_num": 255000000000
+  },
+  "73e9be52f733": {
+    "href": "https://ollama.com/library/mistral-5-flash:422b-a24b-gguf-bf16",
+    "name": "mistral-5-flash:422b-a24b-gguf-bf16",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "255GB",
+    "size_num": 255000000000
+  },
+  "a5e81f1b24be": {
+    "href": "https://ollama.com/library/mistral-5-flash:422b-a24b-mlx-bf16",
+    "name": "mistral-5-flash:422b-a24b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "255GB",
+    "size_num": 255000000000
+  },
+  "a890d38135ac": {
+    "href": "https://ollama.com/library/mistral-5-flash:422b-a24b-nvfp4",
+    "name": "mistral-5-flash:422b-a24b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "234GB",
+    "size_num": 234000000000
+  },
+  "ed12bb169c1a": {
+    "href": "https://ollama.com/library/mistral-5-flash:422b-a24b-q4_K_M",
+    "name": "mistral-5-flash:422b-a24b-q4_K_M",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "232GB",
+    "size_num": 232000000000
+  }
+}

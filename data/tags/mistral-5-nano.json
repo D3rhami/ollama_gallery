@@ -1,0 +1,80 @@
+{
+  "7d7ca8fe1062": {
+    "href": "https://ollama.com/library/mistral-5-nano:latest",
+    "name": "mistral-5-nano:latest",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "53GB - 54GB",
+    "size_num": 0
+  },
+  "910060b49636": {
+    "href": "https://ollama.com/library/mistral-5-nano:95b-a7b-nvfp4",
+    "name": "mistral-5-nano:95b-a7b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "54GB",
+    "size_num": 54000000000
+  },
+  "2b1be44154eb": {
+    "href": "https://ollama.com/library/mistral-5-nano:95b-a7b-q4_K_M",
+    "name": "mistral-5-nano:95b-a7b-q4_K_M",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "53GB",
+    "size_num": 53000000000
+  },
+  "82e2f2944911": {
+    "href": "https://ollama.com/library/mistral-5-nano:95b-a7b-bf16",
+    "name": "mistral-5-nano:95b-a7b-bf16",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "59GB - 60GB",
+    "size_num": 0
+  },
+  "dc8489df6123": {
+    "href": "https://ollama.com/library/mistral-5-nano:95b-a7b-gguf-bf16",
+    "name": "mistral-5-nano:95b-a7b-gguf-bf16",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "60GB",
+    "size_num": 60000000000
+  },
+  "37c66b6a2572": {
+    "href": "https://ollama.com/library/mistral-5-nano:95b-a7b-mlx-bf16",
+    "name": "mistral-5-nano:95b-a7b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text"
+    ],
+    "updated_str": "yesterday",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "59GB",
+    "size_num": 59000000000
+  }
+}

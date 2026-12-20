@@ -1,0 +1,18 @@
+{
+  "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+  "capabilities": [
+    "vision",
+    "tools",
+    "thinking"
+  ],
+  "parameters": [
+    "30b"
+  ],
+  "pull_str": "18.9K",
+  "pull": 18900,
+  "tag_count": 5,
+  "updated": "19 hours ago",
+  "update_date": "2026-12-19",
+  "link": "https://ollama.com/library/muse-glimmer-1.5",
+  "popularity": 279
+}

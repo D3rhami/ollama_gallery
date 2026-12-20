@@ -1,0 +1,15 @@
+{
+  "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+  "capabilities": [
+    "tools",
+    "thinking"
+  ],
+  "parameters": [],
+  "pull_str": "1,395",
+  "pull": 1395,
+  "tag_count": 6,
+  "updated": "yesterday",
+  "update_date": "2026-12-19",
+  "link": "https://ollama.com/library/mistral-5-nano",
+  "popularity": 285
+}

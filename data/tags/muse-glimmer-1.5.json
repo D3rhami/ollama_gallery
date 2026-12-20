@@ -1,0 +1,72 @@
+{
+  "f43e38a7abe8": {
+    "href": "https://ollama.com/library/muse-glimmer-1.5:latest",
+    "name": "muse-glimmer-1.5:latest",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "19 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  },
+  "f768d50e1b7a": {
+    "href": "https://ollama.com/library/muse-glimmer-1.5:30b-gguf-bf16",
+    "name": "muse-glimmer-1.5:30b-gguf-bf16",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "19 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "65GB",
+    "size_num": 65000000000
+  },
+  "5025d318a817": {
+    "href": "https://ollama.com/library/muse-glimmer-1.5:30b-mlx-bf16",
+    "name": "muse-glimmer-1.5:30b-mlx-bf16                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "19 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "65GB",
+    "size_num": 65000000000
+  },
+  "4cf00de1d524": {
+    "href": "https://ollama.com/library/muse-glimmer-1.5:30b-nvfp4",
+    "name": "muse-glimmer-1.5:30b-nvfp4                                                                                  MLX",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "19 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  },
+  "3f2693b5ab12": {
+    "href": "https://ollama.com/library/muse-glimmer-1.5:30b-q4_K",
+    "name": "muse-glimmer-1.5:30b-q4_K",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "20 hours ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "19GB",
+    "size_num": 19000000000
+  }
+}
