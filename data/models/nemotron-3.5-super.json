@@ -3,16 +3,17 @@
   "capabilities": [
     "vision",
     "tools",
-    "thinking"
+    "thinking",
+    "cloud"
   ],
   "parameters": [
     "120b"
   ],
-  "pull_str": "87.1K",
-  "pull": 87100,
-  "tag_count": 7,
-  "updated": "2 months ago",
-  "update_date": "2026-10-23",
+  "pull_str": "89.4K",
+  "pull": 89400,
+  "tag_count": 8,
+  "updated": "2 days ago",
+  "update_date": "2026-12-22",
   "link": "https://ollama.com/library/nemotron-3.5-super",
   "popularity": 263
 }

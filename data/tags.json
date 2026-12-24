@@ -86992,10 +86992,24 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "80GB - 90GB",
+      "size_num": 0
+    },
+    "e9855c959ce0": {
+      "href": "https://ollama.com/library/nemotron-3.5-super:cloud",
+      "name": "nemotron-3.5-super:cloud",
+      "input_types": [
+        "Text",
+        "Image"
+      ],
+      "updated_str": "2 days ago",
+      "update_date": "2026-12-22",
+      "context_window": "256K",
+      "context_window_num": 256000,
+      "size_str": "",
       "size_num": 0
     },
     "45c225544aa0": {
@@ -87006,7 +87020,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "249GB",
@@ -87020,7 +87034,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "-",
       "context_window_num": 0,
       "size_str": "249GB",
@@ -87034,7 +87048,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "-",
       "context_window_num": 0,
       "size_str": "130GB",
@@ -87048,7 +87062,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "-",
       "context_window_num": 0,
       "size_str": "80GB",
@@ -87062,7 +87076,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "90GB",
@@ -87076,7 +87090,7 @@
         "Image"
       ],
       "updated_str": "2 months ago",
-      "update_date": "2026-10-23",
+      "update_date": "2026-10-24",
       "context_window": "1M",
       "context_window_num": 1000000,
       "size_str": "133GB",
