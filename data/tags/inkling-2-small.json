@@ -1,18 +1,4 @@
 {
-  "bdd041698a3c": {
-    "href": "https://ollama.com/library/inkling-2-small:latest",
-    "name": "inkling-2-small:latest",
-    "input_types": [
-      "Text",
-      "Image"
-    ],
-    "updated_str": "4 days ago",
-    "update_date": "2026-12-19",
-    "context_window": "1M",
-    "context_window_num": 1000000,
-    "size_str": "394GB - 397GB",
-    "size_num": 0
-  },
   "7eaf7c8880a5": {
     "href": "https://ollama.com/library/inkling-2-small:cloud",
     "name": "inkling-2-small:cloud",
@@ -21,10 +7,24 @@
       "Image"
     ],
     "updated_str": "1 month ago",
-    "update_date": "2026-11-23",
+    "update_date": "2026-11-25",
     "context_window": "1M",
     "context_window_num": 1000000,
     "size_str": "",
+    "size_num": 0
+  },
+  "bdd041698a3c": {
+    "href": "https://ollama.com/library/inkling-2-small:594b-a17b",
+    "name": "inkling-2-small:594b-a17b",
+    "input_types": [
+      "Text",
+      "Image"
+    ],
+    "updated_str": "6 days ago",
+    "update_date": "2026-12-19",
+    "context_window": "1M",
+    "context_window_num": 1000000,
+    "size_str": "394GB - 397GB",
     "size_num": 0
   },
   "19f7c01c67a1": {
@@ -34,7 +34,7 @@
       "Text",
       "Image"
     ],
-    "updated_str": "4 days ago",
+    "updated_str": "6 days ago",
     "update_date": "2026-12-19",
     "context_window": "1M",
     "context_window_num": 1000000,
@@ -48,7 +48,7 @@
       "Text",
       "Image"
     ],
-    "updated_str": "4 days ago",
+    "updated_str": "6 days ago",
     "update_date": "2026-12-19",
     "context_window": "1M",
     "context_window_num": 1000000,
