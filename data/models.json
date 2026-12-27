@@ -13,7 +13,7 @@
     "pull": 122100000,
     "tag_count": 89,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3.1",
     "popularity": 1
   },
@@ -23,11 +23,11 @@
       "embedding"
     ],
     "parameters": [],
-    "pull_str": "101.8M",
-    "pull": 101800000,
+    "pull_str": "101.9M",
+    "pull": 101900000,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nomic-embed-text",
     "popularity": 2
   },
@@ -50,7 +50,7 @@
     "pull": 96300000,
     "tag_count": 27,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepseek-r1",
     "popularity": 3
   },
@@ -63,11 +63,11 @@
       "1b",
       "3b"
     ],
-    "pull_str": "90.4M",
-    "pull": 90400000,
+    "pull_str": "90.5M",
+    "pull": 90500000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3.2",
     "popularity": 4
   },
@@ -85,11 +85,11 @@
       "32b",
       "72b"
     ],
-    "pull_str": "53.2M",
-    "pull": 53200000,
+    "pull_str": "53.5M",
+    "pull": 53500000,
     "tag_count": 117,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/qwen2.5",
     "popularity": 5
   },
@@ -109,11 +109,11 @@
       "32b",
       "235b"
     ],
-    "pull_str": "49.2M",
-    "pull": 49200000,
+    "pull_str": "49.4M",
+    "pull": 49400000,
     "tag_count": 41,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen3",
     "popularity": 6
   },
@@ -129,11 +129,11 @@
       "12b",
       "27b"
     ],
-    "pull_str": "42.9M",
-    "pull": 42900000,
+    "pull_str": "43M",
+    "pull": 43000000,
     "tag_count": 20,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/gemma3",
     "popularity": 7
   },
@@ -149,7 +149,7 @@
     "pull": 38400000,
     "tag_count": 90,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/gemma2",
     "popularity": 8
   },
@@ -165,7 +165,7 @@
     "pull": 34600000,
     "tag_count": 75,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/mistral",
     "popularity": 9
   },
@@ -185,11 +185,11 @@
       "26b",
       "31b"
     ],
-    "pull_str": "32.3M",
-    "pull": 32300000,
+    "pull_str": "32.4M",
+    "pull": 32400000,
     "tag_count": 45,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/gemma4",
     "popularity": 10
   },
@@ -209,11 +209,11 @@
       "35b",
       "122b"
     ],
-    "pull_str": "31.7M",
-    "pull": 31700000,
+    "pull_str": "31.9M",
+    "pull": 31900000,
     "tag_count": 63,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/qwen3.5",
     "popularity": 11
   },
@@ -228,7 +228,7 @@
     "pull": 26200000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3",
     "popularity": 12
   },
@@ -249,24 +249,9 @@
     "pull": 25700000,
     "tag_count": 180,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen2.5-coder",
     "popularity": 13
-  },
-  "phi3": {
-    "description": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
-    "capabilities": [],
-    "parameters": [
-      "3.8b",
-      "14b"
-    ],
-    "pull_str": "18.5M",
-    "pull": 18500000,
-    "tag_count": 60,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/phi3",
-    "popularity": 14
   },
   "mxbai-embed-large": {
     "description": "State-of-the-art large embedding model from mixedbread.ai",
@@ -280,8 +265,23 @@
     "pull": 18500000,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/mxbai-embed-large",
+    "popularity": 14
+  },
+  "phi3": {
+    "description": "Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.",
+    "capabilities": [],
+    "parameters": [
+      "3.8b",
+      "14b"
+    ],
+    "pull_str": "18.5M",
+    "pull": 18500000,
+    "tag_count": 60,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/phi3",
     "popularity": 15
   },
   "gpt-oss": {
@@ -295,11 +295,11 @@
       "20b",
       "120b"
     ],
-    "pull_str": "16.9M",
-    "pull": 16900000,
+    "pull_str": "17M",
+    "pull": 17000000,
     "tag_count": 4,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/gpt-oss",
     "popularity": 16
   },
@@ -317,7 +317,7 @@
     "pull": 15700000,
     "tag_count": 90,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llava",
     "popularity": 17
   },
@@ -334,7 +334,7 @@
     "pull": 12400000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen3-coder",
     "popularity": 18
   },
@@ -350,7 +350,7 @@
     "pull": 10000000,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/bge-m3",
     "popularity": 19
   },
@@ -365,7 +365,7 @@
     "pull": 9800000,
     "tag_count": 2,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/glm-ocr",
     "popularity": 20
   },
@@ -379,11 +379,11 @@
     "parameters": [
       "27b"
     ],
-    "pull_str": "9.6M",
-    "pull": 9600000,
+    "pull_str": "9.7M",
+    "pull": 9700000,
     "tag_count": 11,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/qwen3.8",
     "popularity": 21
   },
@@ -400,7 +400,7 @@
     "pull": 9000000,
     "tag_count": 179,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/codellama",
     "popularity": 22
   },
@@ -421,24 +421,9 @@
     "pull": 8600000,
     "tag_count": 355,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/qwen",
     "popularity": 23
-  },
-  "gemma": {
-    "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1",
-    "capabilities": [],
-    "parameters": [
-      "2b",
-      "7b"
-    ],
-    "pull_str": "8.6M",
-    "pull": 8600000,
-    "tag_count": 90,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/gemma",
-    "popularity": 24
   },
   "qwen3.6": {
     "description": "Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation than previous Qwen models.",
@@ -451,12 +436,27 @@
       "27b",
       "35b"
     ],
-    "pull_str": "8.5M",
-    "pull": 8500000,
+    "pull_str": "8.6M",
+    "pull": 8600000,
     "tag_count": 30,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/qwen3.6",
+    "popularity": 24
+  },
+  "gemma": {
+    "description": "Gemma is a family of lightweight, state-of-the-art open models built by Google DeepMind. Updated to version 1.1",
+    "capabilities": [],
+    "parameters": [
+      "2b",
+      "7b"
+    ],
+    "pull_str": "8.6M",
+    "pull": 8600000,
+    "tag_count": 90,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/gemma",
     "popularity": 25
   },
   "qwen3-vl": {
@@ -478,7 +478,7 @@
     "pull": 8500000,
     "tag_count": 36,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/qwen3-vl",
     "popularity": 26
   },
@@ -492,7 +492,7 @@
     "pull": 7900000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/phi4",
     "popularity": 27
   },
@@ -507,8 +507,8 @@
     "pull_str": "7.8M",
     "pull": 7800000,
     "tag_count": 90,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/llama2",
     "popularity": 28
   },
@@ -523,11 +523,11 @@
       "32b",
       "72b"
     ],
-    "pull_str": "7.3M",
-    "pull": 7300000,
+    "pull_str": "7.4M",
+    "pull": 7400000,
     "tag_count": 12,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen2.5vl",
     "popularity": 29
   },
@@ -541,7 +541,7 @@
     "pull": 7200000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/tinyllama",
     "popularity": 30
   },
@@ -560,7 +560,7 @@
     "pull": 6500000,
     "tag_count": 86,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/qwen2",
     "popularity": 31
   },
@@ -576,7 +576,7 @@
     "pull": 5900000,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/minicpm-v",
     "popularity": 32
   },
@@ -592,7 +592,7 @@
     "pull": 5900000,
     "tag_count": 15,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/mistral-nemo",
     "popularity": 33
   },
@@ -609,7 +609,7 @@
     "pull": 5800000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/llama3.2-vision",
     "popularity": 34
   },
@@ -627,7 +627,7 @@
     "pull": 5400000,
     "tag_count": 8,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen3-embedding",
     "popularity": 35
   },
@@ -642,8 +642,8 @@
     "pull_str": "5.1M",
     "pull": 5100000,
     "tag_count": 90,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/deepseek-coder",
     "popularity": 36
   },
@@ -659,7 +659,7 @@
     "pull": 4600000,
     "tag_count": 12,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3.3",
     "popularity": 37
   },
@@ -677,7 +677,7 @@
     "pull": 4400000,
     "tag_count": 45,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/smollm2",
     "popularity": 38
   },
@@ -691,7 +691,7 @@
     "pull": 4300000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/dolphin3",
     "popularity": 39
   },
@@ -708,7 +708,7 @@
     "pull": 4200000,
     "tag_count": 2,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/all-minilm",
     "popularity": 40
   },
@@ -722,7 +722,7 @@
     "pull": 3900000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepseek-v3",
     "popularity": 41
   },
@@ -737,7 +737,7 @@
     "pull": 3800000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/olmo2",
     "popularity": 42
   },
@@ -752,7 +752,7 @@
     "pull": 3500000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/deepseek-coder-v2",
     "popularity": 43
   },
@@ -763,11 +763,11 @@
       "2b",
       "7b"
     ],
-    "pull_str": "3.4M",
-    "pull": 3400000,
+    "pull_str": "3.5M",
+    "pull": 3500000,
     "tag_count": 75,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/codegemma",
     "popularity": 44
   },
@@ -783,7 +783,7 @@
     "pull": 3300000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/embeddinggemma",
     "popularity": 45
   },
@@ -800,7 +800,7 @@
     "pull": 3300000,
     "tag_count": 111,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/orca-mini",
     "popularity": 46
   },
@@ -820,7 +820,7 @@
     "pull": 3300000,
     "tag_count": 5,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/snowflake-arctic-embed",
     "popularity": 47
   },
@@ -837,7 +837,7 @@
     "pull": 3200000,
     "tag_count": 18,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/mistral-small",
     "popularity": 48
   },
@@ -853,7 +853,7 @@
     "pull": 3200000,
     "tag_count": 61,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/starcoder2",
     "popularity": 49
   },
@@ -870,7 +870,7 @@
     "pull": 3200000,
     "tag_count": 30,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite3.1-moe",
     "popularity": 50
   },
@@ -888,7 +888,7 @@
     "pull": 3200000,
     "tag_count": 9,
     "updated": "11 months ago",
-    "update_date": "2026-01-26",
+    "update_date": "2026-01-27",
     "link": "https://ollama.com/library/translategemma",
     "popularity": 51
   },
@@ -906,26 +906,9 @@
     "pull": 3100000,
     "tag_count": 4,
     "updated": "9 months ago",
-    "update_date": "2026-03-26",
+    "update_date": "2026-03-27",
     "link": "https://ollama.com/library/nemotron-3-super",
     "popularity": 52
-  },
-  "mixtral": {
-    "description": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
-    "capabilities": [
-      "tools"
-    ],
-    "parameters": [
-      "8x7b",
-      "8x22b"
-    ],
-    "pull_str": "3M",
-    "pull": 3000000,
-    "tag_count": 60,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/mixtral",
-    "popularity": 53
   },
   "devstral-small-2": {
     "description": "24B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents.",
@@ -940,8 +923,25 @@
     "pull": 3000000,
     "tag_count": 4,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/devstral-small-2",
+    "popularity": 53
+  },
+  "mixtral": {
+    "description": "A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.",
+    "capabilities": [
+      "tools"
+    ],
+    "parameters": [
+      "8x7b",
+      "8x22b"
+    ],
+    "pull_str": "3M",
+    "pull": 3000000,
+    "tag_count": 60,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/mixtral",
     "popularity": 54
   },
   "llama2-uncensored": {
@@ -955,7 +955,7 @@
     "pull": 2800000,
     "tag_count": 29,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/llama2-uncensored",
     "popularity": 55
   },
@@ -971,7 +971,7 @@
     "pull": 2800000,
     "tag_count": 90,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/smollm",
     "popularity": 56
   },
@@ -988,7 +988,7 @@
     "pull": 2700000,
     "tag_count": 6,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/gemma3n",
     "popularity": 57
   },
@@ -1005,7 +1005,7 @@
     "pull": 2700000,
     "tag_count": 12,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/falcon3",
     "popularity": 58
   },
@@ -1020,7 +1020,7 @@
     "pull": 2700000,
     "tag_count": 45,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/sqlcoder",
     "popularity": 59
   },
@@ -1037,7 +1037,7 @@
     "pull": 2700000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/mistral-small3.2",
     "popularity": 60
   },
@@ -1049,11 +1049,11 @@
     "parameters": [
       "1.8b"
     ],
-    "pull_str": "2.4M",
-    "pull": 2400000,
+    "pull_str": "2.5M",
+    "pull": 2500000,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/moondream",
     "popularity": 61
   },
@@ -1069,7 +1069,7 @@
     "pull": 2400000,
     "tag_count": 2,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llava-llama3",
     "popularity": 62
   },
@@ -1079,11 +1079,11 @@
       "tools"
     ],
     "parameters": [],
-    "pull_str": "2.3M",
-    "pull": 2300000,
+    "pull_str": "2.4M",
+    "pull": 2400000,
     "tag_count": 2,
     "updated": "10 months ago",
-    "update_date": "2026-02-26",
+    "update_date": "2026-02-27",
     "link": "https://ollama.com/library/qwen3-coder-next",
     "popularity": 63
   },
@@ -1098,7 +1098,7 @@
     "pull": 2300000,
     "tag_count": 3,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/glm-4.7-flash",
     "popularity": 64
   },
@@ -1114,7 +1114,7 @@
     "pull": 2300000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwq",
     "popularity": 65
   },
@@ -1131,7 +1131,7 @@
     "pull": 2300000,
     "tag_count": 90,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/starcoder",
     "popularity": 66
   },
@@ -1146,9 +1146,25 @@
     "pull": 2300000,
     "tag_count": 45,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/dolphin-llama3",
     "popularity": 67
+  },
+  "qwen4": {
+    "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "parameters": [],
+    "pull_str": "2.3M",
+    "pull": 2300000,
+    "tag_count": 7,
+    "updated": "1 week ago",
+    "update_date": "2026-12-20",
+    "link": "https://ollama.com/library/qwen4",
+    "popularity": 68
   },
   "cogito": {
     "description": "Cogito v1 Preview is a family of hybrid reasoning models by Deep Cogito that outperform the best available open models of the same size, including counterparts from LLaMA, DeepSeek, and Qwen across most standard benchmarks.",
@@ -1166,9 +1182,9 @@
     "pull": 2200000,
     "tag_count": 14,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/cogito",
-    "popularity": 68
+    "popularity": 69
   },
   "wizardcoder": {
     "description": "State-of-the-art code generation model",
@@ -1180,24 +1196,8 @@
     "pull": 2200000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/wizardcoder",
-    "popularity": 69
-  },
-  "qwen4": {
-    "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
-    ],
-    "parameters": [],
-    "pull_str": "2.2M",
-    "pull": 2200000,
-    "tag_count": 7,
-    "updated": "1 week ago",
-    "update_date": "2026-12-19",
-    "link": "https://ollama.com/library/qwen4",
     "popularity": 70
   },
   "openhermes": {
@@ -1208,7 +1208,7 @@
     "pull": 2100000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/openhermes",
     "popularity": 71
   },
@@ -1224,7 +1224,7 @@
     "pull": 2100000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/phi4-mini",
     "popularity": 72
   },
@@ -1239,7 +1239,7 @@
     "pull": 2100000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/dolphin-mixtral",
     "popularity": 73
   },
@@ -1253,7 +1253,7 @@
     "pull": 2000000,
     "tag_count": 105,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/dolphin-mistral",
     "popularity": 74
   },
@@ -1271,7 +1271,7 @@
     "pull": 2000000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/llama4",
     "popularity": 75
   },
@@ -1290,7 +1290,7 @@
     "pull": 1900000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/hermes3",
     "popularity": 76
   },
@@ -1307,7 +1307,7 @@
     "pull": 1900000,
     "tag_count": 149,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/granite-code",
     "popularity": 77
   },
@@ -1326,7 +1326,7 @@
     "pull": 1800000,
     "tag_count": 9,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/ministral-3",
     "popularity": 78
   },
@@ -1340,7 +1340,7 @@
     "pull": 1800000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/phi4-reasoning",
     "popularity": 79
   },
@@ -1356,7 +1356,7 @@
     "pull": 1700000,
     "tag_count": 162,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/yi",
     "popularity": 80
   },
@@ -1374,7 +1374,7 @@
     "pull": 1700000,
     "tag_count": 9,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite4",
     "popularity": 81
   },
@@ -1388,7 +1388,7 @@
     "pull": 1700000,
     "tag_count": 12,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/dolphin-phi",
     "popularity": 82
   },
@@ -1404,7 +1404,7 @@
     "pull": 1600000,
     "tag_count": 29,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/command-r",
     "popularity": 83
   },
@@ -1418,7 +1418,7 @@
     "pull": 1600000,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/mistral-openorca",
     "popularity": 84
   },
@@ -1432,9 +1432,23 @@
     "pull": 1600000,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/phi",
     "popularity": 85
+  },
+  "nomic-embed-text-v2-moe": {
+    "description": "nomic-embed-text-v2-moe is a multilingual MoE text embedding model that excels at multilingual retrieval.",
+    "capabilities": [
+      "embedding"
+    ],
+    "parameters": [],
+    "pull_str": "1.5M",
+    "pull": 1500000,
+    "tag_count": 1,
+    "updated": "1 year ago",
+    "update_date": "2025-12-27",
+    "link": "https://ollama.com/library/nomic-embed-text-v2-moe",
+    "popularity": 86
   },
   "magistral": {
     "description": "Magistral is a small, efficient reasoning model with 24B parameters.",
@@ -1449,22 +1463,8 @@
     "pull": 1500000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/magistral",
-    "popularity": 86
-  },
-  "nomic-embed-text-v2-moe": {
-    "description": "nomic-embed-text-v2-moe is a multilingual MoE text embedding model that excels at multilingual retrieval.",
-    "capabilities": [
-      "embedding"
-    ],
-    "parameters": [],
-    "pull_str": "1.5M",
-    "pull": 1500000,
-    "tag_count": 1,
-    "updated": "1 year ago",
-    "update_date": "2025-12-26",
-    "link": "https://ollama.com/library/nomic-embed-text-v2-moe",
     "popularity": 87
   },
   "openchat": {
@@ -1477,7 +1477,7 @@
     "pull": 1500000,
     "tag_count": 45,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/openchat",
     "popularity": 88
   },
@@ -1493,7 +1493,7 @@
     "pull": 1400000,
     "tag_count": 26,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/falcon",
     "popularity": 89
   },
@@ -1509,23 +1509,9 @@
     "pull": 1400000,
     "tag_count": 105,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/vicuna",
     "popularity": 90
-  },
-  "codestral": {
-    "description": "Codestral is Mistral AI’s first-ever code model designed for code generation tasks.",
-    "capabilities": [],
-    "parameters": [
-      "22b"
-    ],
-    "pull_str": "1.4M",
-    "pull": 1400000,
-    "tag_count": 14,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/codestral",
-    "popularity": 91
   },
   "wizard-vicuna-uncensored": {
     "description": "Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford.",
@@ -1539,8 +1525,22 @@
     "pull": 1400000,
     "tag_count": 45,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/wizard-vicuna-uncensored",
+    "popularity": 91
+  },
+  "codestral": {
+    "description": "Codestral is Mistral AI’s first-ever code model designed for code generation tasks.",
+    "capabilities": [],
+    "parameters": [
+      "22b"
+    ],
+    "pull_str": "1.4M",
+    "pull": 1400000,
+    "tag_count": 14,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/codestral",
     "popularity": 92
   },
   "deepseek-llm": {
@@ -1554,7 +1554,7 @@
     "pull": 1400000,
     "tag_count": 58,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/deepseek-llm",
     "popularity": 93
   },
@@ -1570,7 +1570,7 @@
     "pull": 1400000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/mistral-large",
     "popularity": 94
   },
@@ -1586,7 +1586,7 @@
     "pull": 1400000,
     "tag_count": 2,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llava-phi3",
     "popularity": 95
   },
@@ -1600,7 +1600,7 @@
     "pull": 1400000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/glm4",
     "popularity": 96
   },
@@ -1615,7 +1615,7 @@
     "pull": 1400000,
     "tag_count": 34,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/zephyr",
     "popularity": 97
   },
@@ -1632,7 +1632,7 @@
     "pull": 1300000,
     "tag_count": 3,
     "updated": "11 months ago",
-    "update_date": "2026-01-26",
+    "update_date": "2026-01-27",
     "link": "https://ollama.com/library/lfm2.5-thinking",
     "popularity": 98
   },
@@ -1646,7 +1646,7 @@
     "pull": 1300000,
     "tag_count": 45,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/neural-chat",
     "popularity": 99
   },
@@ -1661,7 +1661,7 @@
     "pull": 1300000,
     "tag_count": 58,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/nous-hermes",
     "popularity": 100
   },
@@ -1676,7 +1676,7 @@
     "pull": 1300000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/deepseek-v2",
     "popularity": 101
   },
@@ -1690,7 +1690,7 @@
     "pull": 1300000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepscaler",
     "popularity": 102
   },
@@ -1705,7 +1705,7 @@
     "pull": 1300000,
     "tag_count": 19,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/wizardlm2",
     "popularity": 103
   },
@@ -1720,7 +1720,7 @@
     "pull": 1300000,
     "tag_count": 30,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/llama2-chinese",
     "popularity": 104
   },
@@ -1736,7 +1736,7 @@
     "pull": 1300000,
     "tag_count": 45,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/qwen2-math",
     "popularity": 105
   },
@@ -1751,7 +1751,7 @@
     "pull": 1200000,
     "tag_count": 75,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/stablelm2",
     "popularity": 106
   },
@@ -1767,7 +1767,7 @@
     "pull": 1200000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/devstral",
     "popularity": 107
   },
@@ -1782,7 +1782,7 @@
     "pull": 1200000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/yi-coder",
     "popularity": 108
   },
@@ -1799,7 +1799,7 @@
     "pull": 1200000,
     "tag_count": 2,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite3.3",
     "popularity": 109
   },
@@ -1814,7 +1814,7 @@
     "pull": 1200000,
     "tag_count": 12,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/openthinker",
     "popularity": 110
   },
@@ -1829,7 +1829,7 @@
     "pull": 1200000,
     "tag_count": 28,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/aya",
     "popularity": 111
   },
@@ -1843,7 +1843,7 @@
     "pull": 1200000,
     "tag_count": 21,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/codeqwen",
     "popularity": 112
   },
@@ -1859,7 +1859,7 @@
     "pull": 1200000,
     "tag_count": 3,
     "updated": "10 months ago",
-    "update_date": "2026-02-26",
+    "update_date": "2026-02-27",
     "link": "https://ollama.com/library/lfm2",
     "popularity": 113
   },
@@ -1875,7 +1875,7 @@
     "pull": 1200000,
     "tag_count": 60,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/wizard-math",
     "popularity": 114
   },
@@ -1892,7 +1892,7 @@
     "pull": 1200000,
     "tag_count": 60,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/internlm2",
     "popularity": 115
   },
@@ -1907,7 +1907,7 @@
     "pull": 1200000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nous-hermes2",
     "popularity": 116
   },
@@ -1924,7 +1924,7 @@
     "pull": 1200000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/aya-expanse",
     "popularity": 117
   },
@@ -1939,7 +1939,7 @@
     "pull": 1200000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama-guard3",
     "popularity": 118
   },
@@ -1953,56 +1953,9 @@
     "pull": 1200000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/stable-code",
     "popularity": 119
-  },
-  "xwinlm": {
-    "description": "Conversational model based on Llama 2 that performs competitively on various benchmarks.",
-    "capabilities": [],
-    "parameters": [
-      "7b",
-      "13b"
-    ],
-    "pull_str": "1.1M",
-    "pull": 1100000,
-    "tag_count": 72,
-    "updated": "3 years ago",
-    "update_date": "2023-12-26",
-    "link": "https://ollama.com/library/xwinlm",
-    "popularity": 120
-  },
-  "dolphincoder": {
-    "description": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
-    "capabilities": [],
-    "parameters": [
-      "7b",
-      "15b"
-    ],
-    "pull_str": "1.1M",
-    "pull": 1100000,
-    "tag_count": 30,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/dolphincoder",
-    "popularity": 121
-  },
-  "granite3-dense": {
-    "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
-    "capabilities": [
-      "tools"
-    ],
-    "parameters": [
-      "2b",
-      "8b"
-    ],
-    "pull_str": "1.1M",
-    "pull": 1100000,
-    "tag_count": 30,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/granite3-dense",
-    "popularity": 122
   },
   "nemotron-3-nano": {
     "description": "Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.",
@@ -2018,8 +1971,55 @@
     "pull": 1100000,
     "tag_count": 14,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nemotron-3-nano",
+    "popularity": 120
+  },
+  "xwinlm": {
+    "description": "Conversational model based on Llama 2 that performs competitively on various benchmarks.",
+    "capabilities": [],
+    "parameters": [
+      "7b",
+      "13b"
+    ],
+    "pull_str": "1.1M",
+    "pull": 1100000,
+    "tag_count": 72,
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
+    "link": "https://ollama.com/library/xwinlm",
+    "popularity": 121
+  },
+  "dolphincoder": {
+    "description": "A 7B and 15B uncensored variant of the Dolphin model family that excels at coding, based on StarCoder2.",
+    "capabilities": [],
+    "parameters": [
+      "7b",
+      "15b"
+    ],
+    "pull_str": "1.1M",
+    "pull": 1100000,
+    "tag_count": 30,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/dolphincoder",
+    "popularity": 122
+  },
+  "granite3-dense": {
+    "description": "The IBM Granite 2B and 8B models are designed to support tool-based use cases and support for retrieval augmented generation (RAG), streamlining code generation, translation and bug fixing.",
+    "capabilities": [
+      "tools"
+    ],
+    "parameters": [
+      "2b",
+      "8b"
+    ],
+    "pull_str": "1.1M",
+    "pull": 1100000,
+    "tag_count": 30,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/granite3-dense",
     "popularity": 123
   },
   "granite3.1-dense": {
@@ -2035,7 +2035,7 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite3.1-dense",
     "popularity": 124
   },
@@ -2052,7 +2052,7 @@
     "pull": 1100000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/mistral-small3.1",
     "popularity": 125
   },
@@ -2066,7 +2066,7 @@
     "pull": 1100000,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/phi3.5",
     "popularity": 126
   },
@@ -2080,7 +2080,7 @@
     "pull": 1100000,
     "tag_count": 45,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/samantha-mistral",
     "popularity": 127
   },
@@ -2095,7 +2095,7 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3-chatqa",
     "popularity": 128
   },
@@ -2110,7 +2110,7 @@
     "pull": 1100000,
     "tag_count": 60,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/yarn-llama2",
     "popularity": 129
   },
@@ -2127,7 +2127,7 @@
     "pull": 1100000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite3.2-vision",
     "popularity": 130
   },
@@ -2144,7 +2144,7 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3-groq-tool-use",
     "popularity": 131
   },
@@ -2159,7 +2159,7 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama3-gradient",
     "popularity": 132
   },
@@ -2172,8 +2172,8 @@
     "pull_str": "1.1M",
     "pull": 1100000,
     "tag_count": 45,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/phind-codellama",
     "popularity": 133
   },
@@ -2187,7 +2187,7 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/solar",
     "popularity": 134
   },
@@ -2201,42 +2201,9 @@
     "pull": 1100000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/starling-lm",
     "popularity": 135
-  },
-  "granite3-moe": {
-    "description": "The IBM Granite 1B and 3B models are the first mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
-    "capabilities": [
-      "tools"
-    ],
-    "parameters": [
-      "1b",
-      "3b"
-    ],
-    "pull_str": "1.1M",
-    "pull": 1100000,
-    "tag_count": 30,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/granite3-moe",
-    "popularity": 136
-  },
-  "shieldgemma": {
-    "description": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
-    "capabilities": [],
-    "parameters": [
-      "2b",
-      "9b",
-      "27b"
-    ],
-    "pull_str": "1.1M",
-    "pull": 1100000,
-    "tag_count": 45,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/shieldgemma",
-    "popularity": 137
   },
   "nemotron-3.5-lightning": {
     "description": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
@@ -2251,8 +2218,41 @@
     "pull": 1100000,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nemotron-3.5-lightning",
+    "popularity": 136
+  },
+  "granite3-moe": {
+    "description": "The IBM Granite 1B and 3B models are the first mixture of experts (MoE) Granite models from IBM designed for low latency usage.",
+    "capabilities": [
+      "tools"
+    ],
+    "parameters": [
+      "1b",
+      "3b"
+    ],
+    "pull_str": "1.1M",
+    "pull": 1100000,
+    "tag_count": 30,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/granite3-moe",
+    "popularity": 137
+  },
+  "shieldgemma": {
+    "description": "ShieldGemma is set of instruction tuned models for evaluating the safety of text prompt input and text output responses against a set of defined safety policies.",
+    "capabilities": [],
+    "parameters": [
+      "2b",
+      "9b",
+      "27b"
+    ],
+    "pull_str": "1.1M",
+    "pull": 1100000,
+    "tag_count": 45,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/shieldgemma",
     "popularity": 138
   },
   "stable-beluga": {
@@ -2263,11 +2263,11 @@
       "13b",
       "70b"
     ],
-    "pull_str": "1M",
-    "pull": 1000000,
+    "pull_str": "1.1M",
+    "pull": 1100000,
     "tag_count": 45,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/stable-beluga",
     "popularity": 139
   },
@@ -2279,7 +2279,7 @@
     "pull": 1000000,
     "tag_count": 73,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/wizardlm",
     "popularity": 140
   },
@@ -2294,7 +2294,7 @@
     "pull": 1000000,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepcoder",
     "popularity": 141
   },
@@ -2309,7 +2309,7 @@
     "pull": 1000000,
     "tag_count": 30,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/orca2",
     "popularity": 142
   },
@@ -2324,7 +2324,7 @@
     "pull": 1000000,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/reader-lm",
     "popularity": 143
   },
@@ -2339,7 +2339,7 @@
     "pull": 1000000,
     "tag_count": 19,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/meditron",
     "popularity": 144
   },
@@ -2351,11 +2351,11 @@
     "parameters": [
       "278m"
     ],
-    "pull_str": "998.2K",
-    "pull": 998200,
+    "pull_str": "999K",
+    "pull": 999000,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/paraphrase-multilingual",
     "popularity": 145
   },
@@ -2363,11 +2363,11 @@
     "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
     "capabilities": [],
     "parameters": [],
-    "pull_str": "995K",
-    "pull": 995000,
+    "pull_str": "996.5K",
+    "pull": 996500,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/llama-pro",
     "popularity": 146
   },
@@ -2377,11 +2377,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "976.1K",
-    "pull": 976100,
+    "pull_str": "976.9K",
+    "pull": 976900,
     "tag_count": 29,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/yarn-mistral",
     "popularity": 147
   },
@@ -2393,11 +2393,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "973K",
-    "pull": 973000,
+    "pull_str": "974.3K",
+    "pull": 974300,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/bakllava",
     "popularity": 148
   },
@@ -2407,11 +2407,11 @@
     "parameters": [
       "13b"
     ],
-    "pull_str": "970.2K",
-    "pull": 970200,
+    "pull_str": "970.9K",
+    "pull": 970900,
     "tag_count": 30,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nexusraven",
     "popularity": 149
   },
@@ -2425,11 +2425,11 @@
       "9b",
       "35b"
     ],
-    "pull_str": "914.3K",
-    "pull": 914300,
+    "pull_str": "924.9K",
+    "pull": 924900,
     "tag_count": 6,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/ornith",
     "popularity": 150
   },
@@ -2441,11 +2441,11 @@
     "parameters": [
       "104b"
     ],
-    "pull_str": "879.1K",
-    "pull": 879100,
+    "pull_str": "880.1K",
+    "pull": 880100,
     "tag_count": 19,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/command-r-plus",
     "popularity": 151
   },
@@ -2457,11 +2457,11 @@
       "7.8b",
       "32b"
     ],
-    "pull_str": "824.6K",
-    "pull": 824600,
+    "pull_str": "825.5K",
+    "pull": 825500,
     "tag_count": 9,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/exaone-deep",
     "popularity": 152
   },
@@ -2476,11 +2476,11 @@
     "parameters": [
       "33b"
     ],
-    "pull_str": "818.9K",
-    "pull": 818900,
+    "pull_str": "820.4K",
+    "pull": 820400,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nemotron3",
     "popularity": 153
   },
@@ -2494,11 +2494,11 @@
       "8b",
       "30b"
     ],
-    "pull_str": "806.7K",
-    "pull": 806700,
+    "pull_str": "810.5K",
+    "pull": 810500,
     "tag_count": 45,
     "updated": "7 months ago",
-    "update_date": "2026-05-26",
+    "update_date": "2026-05-27",
     "link": "https://ollama.com/library/granite4.1",
     "popularity": 154
   },
@@ -2508,11 +2508,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "796.8K",
-    "pull": 796800,
+    "pull_str": "798.2K",
+    "pull": 798200,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/medllama2",
     "popularity": 155
   },
@@ -2525,11 +2525,11 @@
     "parameters": [
       "671b"
     ],
-    "pull_str": "787.6K",
-    "pull": 787600,
+    "pull_str": "788.3K",
+    "pull": 788300,
     "tag_count": 5,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepseek-v3.1",
     "popularity": 156
   },
@@ -2539,11 +2539,11 @@
     "parameters": [
       "1.1b"
     ],
-    "pull_str": "783.2K",
-    "pull": 783200,
+    "pull_str": "783.9K",
+    "pull": 783900,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/tinydolphin",
     "popularity": 157
   },
@@ -2555,11 +2555,11 @@
     "parameters": [
       "4b"
     ],
-    "pull_str": "773.8K",
-    "pull": 773800,
+    "pull_str": "774.6K",
+    "pull": 774600,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nemotron-mini",
     "popularity": 158
   },
@@ -2571,11 +2571,11 @@
     "parameters": [
       "3b"
     ],
-    "pull_str": "763.3K",
-    "pull": 763300,
+    "pull_str": "764.6K",
+    "pull": 764600,
     "tag_count": 1,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/deepseek-ocr",
     "popularity": 159
   },
@@ -2585,11 +2585,11 @@
     "parameters": [
       "9b"
     ],
-    "pull_str": "746.5K",
-    "pull": 746500,
+    "pull_str": "747.4K",
+    "pull": 747400,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/codegeex4",
     "popularity": 160
   },
@@ -2600,11 +2600,11 @@
       "1.5b",
       "8b"
     ],
-    "pull_str": "730K",
-    "pull": 730000,
+    "pull_str": "730.7K",
+    "pull": 730700,
     "tag_count": 6,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/opencoder",
     "popularity": 161
   },
@@ -2614,11 +2614,11 @@
     "parameters": [
       "13b"
     ],
-    "pull_str": "697.2K",
-    "pull": 697200,
+    "pull_str": "697.8K",
+    "pull": 697800,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/wizardlm-uncensored",
     "popularity": 162
   },
@@ -2630,11 +2630,11 @@
     "parameters": [
       "70b"
     ],
-    "pull_str": "676.6K",
-    "pull": 676600,
+    "pull_str": "677.3K",
+    "pull": 677300,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nemotron",
     "popularity": 163
   },
@@ -2646,11 +2646,11 @@
       "7.8b",
       "32b"
     ],
-    "pull_str": "663K",
-    "pull": 663000,
+    "pull_str": "664.4K",
+    "pull": 664400,
     "tag_count": 9,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/exaone3.5",
     "popularity": 164
   },
@@ -2660,27 +2660,13 @@
     "parameters": [
       "70b"
     ],
-    "pull_str": "660.1K",
-    "pull": 660100,
+    "pull_str": "660.6K",
+    "pull": 660600,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/reflection",
     "popularity": 165
-  },
-  "codeup": {
-    "description": "Great code generation model based on Llama2.",
-    "capabilities": [],
-    "parameters": [
-      "13b"
-    ],
-    "pull_str": "648.9K",
-    "pull": 648900,
-    "tag_count": 15,
-    "updated": "3 years ago",
-    "update_date": "2023-12-26",
-    "link": "https://ollama.com/library/codeup",
-    "popularity": 166
   },
   "inkling-2-mini": {
     "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
@@ -2690,12 +2676,26 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "646K",
-    "pull": 646000,
+    "pull_str": "655K",
+    "pull": 655000,
     "tag_count": 4,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/inkling-2-mini",
+    "popularity": 166
+  },
+  "codeup": {
+    "description": "Great code generation model based on Llama2.",
+    "capabilities": [],
+    "parameters": [
+      "13b"
+    ],
+    "pull_str": "649.8K",
+    "pull": 649800,
+    "tag_count": 15,
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
+    "link": "https://ollama.com/library/codeup",
     "popularity": 167
   },
   "qwen3-next": {
@@ -2707,29 +2707,13 @@
     "parameters": [
       "80b"
     ],
-    "pull_str": "645.9K",
-    "pull": 645900,
+    "pull_str": "646.5K",
+    "pull": 646500,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/qwen3-next",
     "popularity": 168
-  },
-  "athene-v2": {
-    "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
-    "capabilities": [
-      "tools"
-    ],
-    "parameters": [
-      "72b"
-    ],
-    "pull_str": "642.2K",
-    "pull": 642200,
-    "tag_count": 15,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
-    "link": "https://ollama.com/library/athene-v2",
-    "popularity": 169
   },
   "ornith-1.5": {
     "description": "Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement.",
@@ -2744,12 +2728,28 @@
       "122b",
       "397b"
     ],
-    "pull_str": "640.8K",
-    "pull": 640800,
+    "pull_str": "645.3K",
+    "pull": 645300,
     "tag_count": 6,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/ornith-1.5",
+    "popularity": 169
+  },
+  "athene-v2": {
+    "description": "Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks.",
+    "capabilities": [
+      "tools"
+    ],
+    "parameters": [
+      "72b"
+    ],
+    "pull_str": "643.1K",
+    "pull": 643100,
+    "tag_count": 15,
+    "updated": "2 years ago",
+    "update_date": "2024-12-27",
+    "link": "https://ollama.com/library/athene-v2",
     "popularity": 170
   },
   "nous-hermes2-mixtral": {
@@ -2758,11 +2758,11 @@
     "parameters": [
       "8x7b"
     ],
-    "pull_str": "637.3K",
-    "pull": 637300,
+    "pull_str": "637.9K",
+    "pull": 637900,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nous-hermes2-mixtral",
     "popularity": 171
   },
@@ -2772,11 +2772,11 @@
     "parameters": [
       "3.8b"
     ],
-    "pull_str": "619K",
-    "pull": 619000,
+    "pull_str": "619.6K",
+    "pull": 619600,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/nuextract",
     "popularity": 172
   },
@@ -2786,11 +2786,11 @@
     "parameters": [
       "13b"
     ],
-    "pull_str": "617.7K",
-    "pull": 617700,
+    "pull_str": "618.3K",
+    "pull": 618300,
     "tag_count": 15,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/everythinglm",
     "popularity": 173
   },
@@ -2800,11 +2800,11 @@
     "parameters": [
       "120b"
     ],
-    "pull_str": "615.5K",
-    "pull": 615500,
+    "pull_str": "616K",
+    "pull": 616000,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/megadolphin",
     "popularity": 174
   },
@@ -2814,11 +2814,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "613.1K",
-    "pull": 613100,
+    "pull_str": "613.7K",
+    "pull": 613700,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/mathstral",
     "popularity": 175
   },
@@ -2828,11 +2828,11 @@
     "parameters": [
       "22b"
     ],
-    "pull_str": "608.2K",
-    "pull": 608200,
+    "pull_str": "608.8K",
+    "pull": 608800,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/solar-pro",
     "popularity": 176
   },
@@ -2842,11 +2842,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "603.7K",
-    "pull": 603700,
+    "pull_str": "604.3K",
+    "pull": 604300,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/magicoder",
     "popularity": 177
   },
@@ -2856,11 +2856,11 @@
     "parameters": [
       "3b"
     ],
-    "pull_str": "591.5K",
-    "pull": 591500,
+    "pull_str": "592.1K",
+    "pull": 592100,
     "tag_count": 15,
-    "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/stablelm-zephyr",
     "popularity": 178
   },
@@ -2870,11 +2870,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "590.9K",
-    "pull": 590900,
+    "pull_str": "591.5K",
+    "pull": 591500,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/notus",
     "popularity": 179
   },
@@ -2884,11 +2884,11 @@
     "parameters": [
       "11b"
     ],
-    "pull_str": "586.5K",
-    "pull": 586500,
+    "pull_str": "587.1K",
+    "pull": 587100,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/falcon2",
     "popularity": 180
   },
@@ -2898,11 +2898,11 @@
     "parameters": [
       "8x7b"
     ],
-    "pull_str": "585.8K",
-    "pull": 585800,
+    "pull_str": "586.4K",
+    "pull": 586400,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/notux",
     "popularity": 181
   },
@@ -2912,11 +2912,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "584.7K",
-    "pull": 584700,
+    "pull_str": "585.4K",
+    "pull": 585400,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/bespoke-minicheck",
     "popularity": 182
   },
@@ -2928,11 +2928,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "583.1K",
-    "pull": 583100,
+    "pull_str": "585K",
+    "pull": 585000,
     "tag_count": 1,
     "updated": "4 months ago",
-    "update_date": "2026-08-26",
+    "update_date": "2026-08-27",
     "link": "https://ollama.com/library/deepseek-v4-pro",
     "popularity": 183
   },
@@ -2945,11 +2945,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "579.3K",
-    "pull": 579300,
+    "pull_str": "580K",
+    "pull": 580000,
     "tag_count": 1,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/minimax-m3",
     "popularity": 184
   },
@@ -2959,11 +2959,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "578.5K",
-    "pull": 578500,
+    "pull_str": "579.8K",
+    "pull": 579800,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/duckdb-nsql",
     "popularity": 185
   },
@@ -2975,27 +2975,13 @@
     "parameters": [
       "70b"
     ],
-    "pull_str": "569.9K",
-    "pull": 569900,
+    "pull_str": "570.5K",
+    "pull": 570500,
     "tag_count": 15,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/firefunction-v2",
     "popularity": 186
-  },
-  "mistrallite": {
-    "description": "MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.",
-    "capabilities": [],
-    "parameters": [
-      "7b"
-    ],
-    "pull_str": "568.5K",
-    "pull": 568500,
-    "tag_count": 15,
-    "updated": "3 years ago",
-    "update_date": "2023-12-26",
-    "link": "https://ollama.com/library/mistrallite",
-    "popularity": 187
   },
   "muse-glimmer": {
     "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
@@ -3007,12 +2993,26 @@
     "parameters": [
       "30b"
     ],
-    "pull_str": "567K",
-    "pull": 567000,
+    "pull_str": "570.4K",
+    "pull": 570400,
     "tag_count": 12,
-    "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "updated": "4 months ago",
+    "update_date": "2026-08-27",
     "link": "https://ollama.com/library/muse-glimmer",
+    "popularity": 187
+  },
+  "mistrallite": {
+    "description": "MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.",
+    "capabilities": [],
+    "parameters": [
+      "7b"
+    ],
+    "pull_str": "569.1K",
+    "pull": 569100,
+    "tag_count": 15,
+    "updated": "3 years ago",
+    "update_date": "2023-12-27",
+    "link": "https://ollama.com/library/mistrallite",
     "popularity": 188
   },
   "rnj-1": {
@@ -3023,11 +3023,11 @@
     "parameters": [
       "8b"
     ],
-    "pull_str": "566.7K",
-    "pull": 566700,
+    "pull_str": "567.6K",
+    "pull": 567600,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/rnj-1",
     "popularity": 189
   },
@@ -3040,11 +3040,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "565.3K",
-    "pull": 565300,
+    "pull_str": "566.6K",
+    "pull": 566600,
     "tag_count": 1,
     "updated": "8 months ago",
-    "update_date": "2026-04-26",
+    "update_date": "2026-04-27",
     "link": "https://ollama.com/library/kimi-k2.6",
     "popularity": 190
   },
@@ -3054,11 +3054,11 @@
     "parameters": [
       "13b"
     ],
-    "pull_str": "561.4K",
-    "pull": 561400,
+    "pull_str": "561.9K",
+    "pull": 561900,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/wizard-vicuna",
     "popularity": 191
   },
@@ -3068,11 +3068,11 @@
     "parameters": [
       "13b"
     ],
-    "pull_str": "554K",
-    "pull": 554000,
+    "pull_str": "554.5K",
+    "pull": 554500,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/open-orca-platypus2",
     "popularity": 192
   },
@@ -3082,11 +3082,11 @@
     "parameters": [
       "34b"
     ],
-    "pull_str": "550.6K",
-    "pull": 550600,
+    "pull_str": "551.4K",
+    "pull": 551400,
     "tag_count": 14,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/codebooga",
     "popularity": 193
   },
@@ -3098,11 +3098,11 @@
     "parameters": [
       "568m"
     ],
-    "pull_str": "545.7K",
-    "pull": 545700,
+    "pull_str": "546.9K",
+    "pull": 546900,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/snowflake-arctic-embed2",
     "popularity": 194
   },
@@ -3115,11 +3115,11 @@
       "4b",
       "27b"
     ],
-    "pull_str": "545.1K",
-    "pull": 545100,
+    "pull_str": "546.6K",
+    "pull": 546600,
     "tag_count": 6,
     "updated": "8 months ago",
-    "update_date": "2026-04-26",
+    "update_date": "2026-04-27",
     "link": "https://ollama.com/library/medgemma",
     "popularity": 195
   },
@@ -3127,11 +3127,11 @@
     "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
     "capabilities": [],
     "parameters": [],
-    "pull_str": "544.3K",
-    "pull": 544300,
+    "pull_str": "545.7K",
+    "pull": 545700,
     "tag_count": 15,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/goliath",
     "popularity": 196
   },
@@ -3143,11 +3143,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "530K",
-    "pull": 530000,
+    "pull_str": "530.9K",
+    "pull": 530900,
     "tag_count": 1,
-    "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "updated": "4 months ago",
+    "update_date": "2026-08-27",
     "link": "https://ollama.com/library/glm-5.3",
     "popularity": 197
   },
@@ -3161,11 +3161,11 @@
       "7b",
       "32b"
     ],
-    "pull_str": "526.6K",
-    "pull": 526600,
+    "pull_str": "527.9K",
+    "pull": 527900,
     "tag_count": 9,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/olmo-3",
     "popularity": 198
   },
@@ -3178,11 +3178,11 @@
       "2b",
       "8b"
     ],
-    "pull_str": "508.9K",
-    "pull": 508900,
+    "pull_str": "509.6K",
+    "pull": 509600,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/granite3.2",
     "popularity": 199
   },
@@ -3195,11 +3195,11 @@
       "30m",
       "278m"
     ],
-    "pull_str": "485.8K",
-    "pull": 485800,
+    "pull_str": "487.3K",
+    "pull": 487300,
     "tag_count": 2,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/granite-embedding",
     "popularity": 200
   },
@@ -3213,11 +3213,11 @@
       "8b",
       "24b"
     ],
-    "pull_str": "484.3K",
-    "pull": 484300,
+    "pull_str": "487.1K",
+    "pull": 487100,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/lfm2.5",
     "popularity": 201
   },
@@ -3231,11 +3231,11 @@
     "parameters": [
       "128b"
     ],
-    "pull_str": "467.6K",
-    "pull": 467600,
+    "pull_str": "468.5K",
+    "pull": 468500,
     "tag_count": 3,
     "updated": "7 months ago",
-    "update_date": "2026-05-26",
+    "update_date": "2026-05-27",
     "link": "https://ollama.com/library/mistral-medium-3.5",
     "popularity": 202
   },
@@ -3247,11 +3247,11 @@
     "parameters": [
       "123b"
     ],
-    "pull_str": "465.8K",
-    "pull": 465800,
+    "pull_str": "467.6K",
+    "pull": 467600,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/devstral-2",
     "popularity": 203
   },
@@ -3263,28 +3263,13 @@
       "8b",
       "20b"
     ],
-    "pull_str": "464.1K",
-    "pull": 464100,
+    "pull_str": "464.9K",
+    "pull": 464900,
     "tag_count": 9,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/sailor2",
     "popularity": 204
-  },
-  "r1-1776": {
-    "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
-    "capabilities": [],
-    "parameters": [
-      "70b",
-      "671b"
-    ],
-    "pull_str": "454.3K",
-    "pull": 454300,
-    "tag_count": 6,
-    "updated": "1 year ago",
-    "update_date": "2025-12-26",
-    "link": "https://ollama.com/library/r1-1776",
-    "popularity": 205
   },
   "granite4.2": {
     "description": "IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license.",
@@ -3294,12 +3279,27 @@
       "8b",
       "30b"
     ],
-    "pull_str": "451.3K",
-    "pull": 451300,
+    "pull_str": "456.6K",
+    "pull": 456600,
     "tag_count": 45,
     "updated": "4 months ago",
-    "update_date": "2026-08-26",
+    "update_date": "2026-08-27",
     "link": "https://ollama.com/library/granite4.2",
+    "popularity": 205
+  },
+  "r1-1776": {
+    "description": "A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity.",
+    "capabilities": [],
+    "parameters": [
+      "70b",
+      "671b"
+    ],
+    "pull_str": "454.8K",
+    "pull": 454800,
+    "tag_count": 6,
+    "updated": "1 year ago",
+    "update_date": "2025-12-27",
+    "link": "https://ollama.com/library/r1-1776",
     "popularity": 206
   },
   "tulu3": {
@@ -3309,11 +3309,11 @@
       "8b",
       "70b"
     ],
-    "pull_str": "450.3K",
-    "pull": 450300,
+    "pull_str": "450.8K",
+    "pull": 450800,
     "tag_count": 6,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/tulu3",
     "popularity": 207
   },
@@ -3326,11 +3326,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "443.7K",
-    "pull": 443700,
+    "pull_str": "450.3K",
+    "pull": 450300,
     "tag_count": 4,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/deepseek-v4.1-flash",
     "popularity": 208
   },
@@ -3342,11 +3342,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "410.4K",
-    "pull": 410400,
+    "pull_str": "411.2K",
+    "pull": 411200,
     "tag_count": 1,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/glm-5.2",
     "popularity": 209
   },
@@ -3356,11 +3356,11 @@
     "parameters": [
       "132b"
     ],
-    "pull_str": "409.4K",
-    "pull": 409400,
+    "pull_str": "410.1K",
+    "pull": 410100,
     "tag_count": 4,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/dbrx",
     "popularity": 210
   },
@@ -3377,11 +3377,11 @@
       "570m",
       "740m"
     ],
-    "pull_str": "393.9K",
-    "pull": 393900,
+    "pull_str": "399.1K",
+    "pull": 399100,
     "tag_count": 20,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/embeddinggemma-2",
     "popularity": 211
   },
@@ -3391,11 +3391,11 @@
     "parameters": [
       "40b"
     ],
-    "pull_str": "385.9K",
-    "pull": 385900,
+    "pull_str": "386.6K",
+    "pull": 386600,
     "tag_count": 5,
     "updated": "3 years ago",
-    "update_date": "2023-12-26",
+    "update_date": "2023-12-27",
     "link": "https://ollama.com/library/alfred",
     "popularity": 212
   },
@@ -3407,11 +3407,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "385.6K",
-    "pull": 385600,
+    "pull_str": "386.6K",
+    "pull": 386600,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/command-r7b",
     "popularity": 213
   },
@@ -3422,11 +3422,11 @@
       "2b",
       "8b"
     ],
-    "pull_str": "375.1K",
-    "pull": 375100,
+    "pull_str": "375.7K",
+    "pull": 375700,
     "tag_count": 7,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/granite3-guardian",
     "popularity": 214
   },
@@ -3438,11 +3438,11 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "354.4K",
-    "pull": 354400,
+    "pull_str": "355.3K",
+    "pull": 355300,
     "tag_count": 5,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/qwen3.8-flash-next",
     "popularity": 215
   },
@@ -3452,11 +3452,11 @@
     "parameters": [
       "3.8b"
     ],
-    "pull_str": "353.2K",
-    "pull": 353200,
+    "pull_str": "353.8K",
+    "pull": 353800,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/phi4-mini-reasoning",
     "popularity": 216
   },
@@ -3469,11 +3469,11 @@
     "parameters": [
       "32b"
     ],
-    "pull_str": "348.6K",
-    "pull": 348600,
+    "pull_str": "349.5K",
+    "pull": 349500,
     "tag_count": 6,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/olmo-3.1",
     "popularity": 217
   },
@@ -3490,11 +3490,11 @@
       "9b",
       "27b"
     ],
-    "pull_str": "342.1K",
-    "pull": 342100,
+    "pull_str": "349K",
+    "pull": 349000,
     "tag_count": 4,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/bonsai-2",
     "popularity": 218
   },
@@ -3504,11 +3504,11 @@
     "parameters": [
       "236b"
     ],
-    "pull_str": "335.8K",
-    "pull": 335800,
+    "pull_str": "336.4K",
+    "pull": 336400,
     "tag_count": 5,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/deepseek-v2.5",
     "popularity": 219
   },
@@ -3520,30 +3520,13 @@
     "parameters": [
       "335m"
     ],
-    "pull_str": "330.4K",
-    "pull": 330400,
+    "pull_str": "331K",
+    "pull": 331000,
     "tag_count": 1,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/bge-large",
     "popularity": 220
-  },
-  "glm-5.3-flash": {
-    "description": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking",
-      "cloud"
-    ],
-    "parameters": [],
-    "pull_str": "298.4K",
-    "pull": 298400,
-    "tag_count": 1,
-    "updated": "4 months ago",
-    "update_date": "2026-08-26",
-    "link": "https://ollama.com/library/glm-5.3-flash",
-    "popularity": 221
   },
   "mimo-v2.6": {
     "description": "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows",
@@ -3555,12 +3538,29 @@
     "parameters": [
       "9b"
     ],
-    "pull_str": "297.9K",
-    "pull": 297900,
+    "pull_str": "304.2K",
+    "pull": 304200,
     "tag_count": 7,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/mimo-v2.6",
+    "popularity": 221
+  },
+  "glm-5.3-flash": {
+    "description": "Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking",
+      "cloud"
+    ],
+    "parameters": [],
+    "pull_str": "300.4K",
+    "pull": 300400,
+    "tag_count": 1,
+    "updated": "4 months ago",
+    "update_date": "2026-08-27",
+    "link": "https://ollama.com/library/glm-5.3-flash",
     "popularity": 222
   },
   "smallthinker": {
@@ -3569,11 +3569,11 @@
     "parameters": [
       "3b"
     ],
-    "pull_str": "295.7K",
-    "pull": 295700,
+    "pull_str": "296K",
+    "pull": 296000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/smallthinker",
     "popularity": 223
   },
@@ -3586,29 +3586,13 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "291.6K",
-    "pull": 291600,
+    "pull_str": "292.3K",
+    "pull": 292300,
     "tag_count": 1,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/kimi-k2.7-code",
     "popularity": 224
-  },
-  "medgemma1.5": {
-    "description": "MedGemma 1.5 4B is an updated version of the MedGemma 4B model.",
-    "capabilities": [
-      "vision"
-    ],
-    "parameters": [
-      "4b"
-    ],
-    "pull_str": "274K",
-    "pull": 274000,
-    "tag_count": 3,
-    "updated": "8 months ago",
-    "update_date": "2026-04-26",
-    "link": "https://ollama.com/library/medgemma1.5",
-    "popularity": 225
   },
   "d3": {
     "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
@@ -3622,43 +3606,29 @@
       "9b",
       "27b"
     ],
-    "pull_str": "273.4K",
-    "pull": 273400,
+    "pull_str": "278K",
+    "pull": 278000,
     "tag_count": 15,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/d3",
-    "popularity": 226
+    "popularity": 225
   },
-  "command-a": {
-    "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+  "medgemma1.5": {
+    "description": "MedGemma 1.5 4B is an updated version of the MedGemma 4B model.",
     "capabilities": [
-      "tools"
+      "vision"
     ],
     "parameters": [
-      "111b"
+      "4b"
     ],
-    "pull_str": "272.6K",
-    "pull": 272600,
+    "pull_str": "275.1K",
+    "pull": 275100,
     "tag_count": 3,
-    "updated": "1 year ago",
-    "update_date": "2025-12-26",
-    "link": "https://ollama.com/library/command-a",
-    "popularity": 227
-  },
-  "cogito-2.1": {
-    "description": "The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.",
-    "capabilities": [],
-    "parameters": [
-      "671b"
-    ],
-    "pull_str": "270.2K",
-    "pull": 270200,
-    "tag_count": 3,
-    "updated": "1 year ago",
-    "update_date": "2025-12-26",
-    "link": "https://ollama.com/library/cogito-2.1",
-    "popularity": 228
+    "updated": "8 months ago",
+    "update_date": "2026-04-27",
+    "link": "https://ollama.com/library/medgemma1.5",
+    "popularity": 226
   },
   "tev1": {
     "description": "A 4B decision model from Together AI for fast classification.",
@@ -3671,12 +3641,42 @@
       "0.8b",
       "4b"
     ],
-    "pull_str": "270K",
-    "pull": 270000,
+    "pull_str": "273.4K",
+    "pull": 273400,
     "tag_count": 12,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/tev1",
+    "popularity": 227
+  },
+  "command-a": {
+    "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
+    "capabilities": [
+      "tools"
+    ],
+    "parameters": [
+      "111b"
+    ],
+    "pull_str": "273.3K",
+    "pull": 273300,
+    "tag_count": 3,
+    "updated": "1 year ago",
+    "update_date": "2025-12-27",
+    "link": "https://ollama.com/library/command-a",
+    "popularity": 228
+  },
+  "cogito-2.1": {
+    "description": "The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.",
+    "capabilities": [],
+    "parameters": [
+      "671b"
+    ],
+    "pull_str": "270.9K",
+    "pull": 270900,
+    "tag_count": 3,
+    "updated": "1 year ago",
+    "update_date": "2025-12-27",
+    "link": "https://ollama.com/library/cogito-2.1",
     "popularity": 229
   },
   "functiongemma": {
@@ -3687,11 +3687,11 @@
     "parameters": [
       "270m"
     ],
-    "pull_str": "262.8K",
-    "pull": 262800,
+    "pull_str": "264.2K",
+    "pull": 264200,
     "tag_count": 2,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/functiongemma",
     "popularity": 230
   },
@@ -3704,11 +3704,11 @@
     "parameters": [
       "65b"
     ],
-    "pull_str": "251.1K",
-    "pull": 251100,
+    "pull_str": "253.4K",
+    "pull": 253400,
     "tag_count": 6,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/ripple-preview",
     "popularity": 231
   },
@@ -3718,11 +3718,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "245.9K",
-    "pull": 245900,
+    "pull_str": "246.2K",
+    "pull": 246200,
     "tag_count": 3,
     "updated": "2 years ago",
-    "update_date": "2024-12-26",
+    "update_date": "2024-12-27",
     "link": "https://ollama.com/library/marco-o1",
     "popularity": 232
   },
@@ -3733,11 +3733,11 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "238.9K",
-    "pull": 238900,
+    "pull_str": "240.6K",
+    "pull": 240600,
     "tag_count": 7,
-    "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "updated": "4 months ago",
+    "update_date": "2026-08-27",
     "link": "https://ollama.com/library/laguna-s-2.1",
     "popularity": 233
   },
@@ -3750,11 +3750,11 @@
     "parameters": [
       "30b"
     ],
-    "pull_str": "229.7K",
-    "pull": 229700,
+    "pull_str": "231.6K",
+    "pull": 231600,
     "tag_count": 5,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nemotron-cascade-2",
     "popularity": 234
   },
@@ -3762,11 +3762,11 @@
     "description": "Phonon is Gradium's text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
     "capabilities": [],
     "parameters": [],
-    "pull_str": "228.5K",
-    "pull": 228500,
+    "pull_str": "230.8K",
+    "pull": 230800,
     "tag_count": 13,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/phonon",
     "popularity": 235
   },
@@ -3778,11 +3778,11 @@
     "parameters": [
       "7b"
     ],
-    "pull_str": "228.5K",
-    "pull": 228500,
+    "pull_str": "229K",
+    "pull": 229000,
     "tag_count": 3,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/command-r7b-arabic",
     "popularity": 236
   },
@@ -3796,11 +3796,11 @@
     "parameters": [
       "27b"
     ],
-    "pull_str": "208.5K",
-    "pull": 208500,
+    "pull_str": "211.8K",
+    "pull": 211800,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/clef",
     "popularity": 237
   },
@@ -3813,11 +3813,11 @@
     "parameters": [
       "1.7b"
     ],
-    "pull_str": "205.8K",
-    "pull": 205800,
+    "pull_str": "210.1K",
+    "pull": 210100,
     "tag_count": 8,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/lfm3",
     "popularity": 238
   },
@@ -3828,11 +3828,11 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "205.5K",
-    "pull": 205500,
+    "pull_str": "207.1K",
+    "pull": 207100,
     "tag_count": 6,
     "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "update_date": "2026-09-27",
     "link": "https://ollama.com/library/laguna-xs-2.1",
     "popularity": 239
   },
@@ -3846,11 +3846,11 @@
       "20b",
       "120b"
     ],
-    "pull_str": "200.4K",
-    "pull": 200400,
+    "pull_str": "200.9K",
+    "pull": 200900,
     "tag_count": 2,
     "updated": "1 year ago",
-    "update_date": "2025-12-26",
+    "update_date": "2025-12-27",
     "link": "https://ollama.com/library/gpt-oss-safeguard",
     "popularity": 240
   },
@@ -3866,11 +3866,11 @@
       "e2b",
       "e4b"
     ],
-    "pull_str": "183.8K",
-    "pull": 183800,
+    "pull_str": "188.7K",
+    "pull": 188700,
     "tag_count": 15,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/nemotron-3.5-bolt",
     "popularity": 241
   },
@@ -3882,13 +3882,31 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "182.2K",
-    "pull": 182200,
+    "pull_str": "183K",
+    "pull": 183000,
     "tag_count": 1,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/nemotron-3-ultra",
     "popularity": 242
+  },
+  "muse-glimmer-1.5": {
+    "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "parameters": [
+      "30b"
+    ],
+    "pull_str": "178.4K",
+    "pull": 178400,
+    "tag_count": 5,
+    "updated": "1 week ago",
+    "update_date": "2026-12-20",
+    "link": "https://ollama.com/library/muse-glimmer-1.5",
+    "popularity": 243
   },
   "d1": {
     "description": "d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B",
@@ -3900,13 +3918,13 @@
       "2b",
       "3b"
     ],
-    "pull_str": "175.5K",
-    "pull": 175500,
+    "pull_str": "177.7K",
+    "pull": 177700,
     "tag_count": 4,
-    "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "updated": "2 months ago",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/d1",
-    "popularity": 243
+    "popularity": 244
   },
   "nimble": {
     "description": "A 9B decision model from Bespoke Labs for fast, typed classification.",
@@ -3918,13 +3936,13 @@
     "parameters": [
       "9b"
     ],
-    "pull_str": "173.5K",
-    "pull": 173500,
+    "pull_str": "176K",
+    "pull": 176000,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nimble",
-    "popularity": 244
+    "popularity": 245
   },
   "flint": {
     "description": "Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents.",
@@ -3935,13 +3953,13 @@
     "parameters": [
       "40b"
     ],
-    "pull_str": "170.3K",
-    "pull": 170300,
+    "pull_str": "172.4K",
+    "pull": 172400,
     "tag_count": 5,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/flint",
-    "popularity": 245
+    "popularity": 246
   },
   "clef-flash": {
     "description": "Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions.",
@@ -3952,13 +3970,13 @@
     "parameters": [
       "9b"
     ],
-    "pull_str": "163.2K",
-    "pull": 163200,
+    "pull_str": "165.3K",
+    "pull": 165300,
     "tag_count": 4,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/clef-flash",
-    "popularity": 246
+    "popularity": 247
   },
   "strands-decider": {
     "description": "A 2B decision model from Strands Agents for fast classification, routing, and scoring.",
@@ -3968,29 +3986,12 @@
     "parameters": [
       "2b"
     ],
-    "pull_str": "162K",
-    "pull": 162000,
+    "pull_str": "163.3K",
+    "pull": 163300,
     "tag_count": 3,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/strands-decider",
-    "popularity": 247
-  },
-  "kimi-k3": {
-    "description": "Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.",
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking",
-      "cloud"
-    ],
-    "parameters": [],
-    "pull_str": "148.7K",
-    "pull": 148700,
-    "tag_count": 1,
-    "updated": "5 months ago",
-    "update_date": "2026-07-26",
-    "link": "https://ollama.com/library/kimi-k3",
     "popularity": 248
   },
   "minicpm-v4.6": {
@@ -4001,11 +4002,11 @@
     "parameters": [
       "1b"
     ],
-    "pull_str": "148.1K",
-    "pull": 148100,
+    "pull_str": "149.5K",
+    "pull": 149500,
     "tag_count": 11,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/minicpm-v4.6",
     "popularity": 249
   },
@@ -4019,29 +4020,29 @@
       "9b",
       "35b"
     ],
-    "pull_str": "146.9K",
-    "pull": 146900,
+    "pull_str": "149.5K",
+    "pull": 149500,
     "tag_count": 7,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/autotrust-jev",
     "popularity": 250
   },
-  "molmo3": {
-    "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+  "kimi-k3": {
+    "description": "Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date.",
     "capabilities": [
-      "vision"
+      "vision",
+      "tools",
+      "thinking",
+      "cloud"
     ],
-    "parameters": [
-      "4b",
-      "8b"
-    ],
-    "pull_str": "143.5K",
-    "pull": 143500,
-    "tag_count": 4,
-    "updated": "3 weeks ago",
-    "update_date": "2026-12-05",
-    "link": "https://ollama.com/library/molmo3",
+    "parameters": [],
+    "pull_str": "149.5K",
+    "pull": 149500,
+    "tag_count": 1,
+    "updated": "5 months ago",
+    "update_date": "2026-07-27",
+    "link": "https://ollama.com/library/kimi-k3",
     "popularity": 251
   },
   "d1-omni": {
@@ -4055,30 +4056,29 @@
       "600m",
       "2b"
     ],
-    "pull_str": "143.5K",
-    "pull": 143500,
+    "pull_str": "145.7K",
+    "pull": 145700,
     "tag_count": 5,
-    "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "updated": "2 months ago",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/d1-omni",
     "popularity": 252
   },
-  "muse-glimmer-1.5": {
-    "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+  "molmo3": {
+    "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
     "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
+      "vision"
     ],
     "parameters": [
-      "30b"
+      "4b",
+      "8b"
     ],
-    "pull_str": "142.9K",
-    "pull": 142900,
-    "tag_count": 5,
-    "updated": "6 days ago",
-    "update_date": "2026-12-20",
-    "link": "https://ollama.com/library/muse-glimmer-1.5",
+    "pull_str": "145.6K",
+    "pull": 145600,
+    "tag_count": 4,
+    "updated": "3 weeks ago",
+    "update_date": "2026-12-06",
+    "link": "https://ollama.com/library/molmo3",
     "popularity": 253
   },
   "lfm3-omni": {
@@ -4091,11 +4091,11 @@
     "parameters": [
       "2b"
     ],
-    "pull_str": "140.7K",
-    "pull": 140700,
+    "pull_str": "142.8K",
+    "pull": 142800,
     "tag_count": 7,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/lfm3-omni",
     "popularity": 254
   },
@@ -4106,11 +4106,11 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "124.4K",
-    "pull": 124400,
+    "pull_str": "125.8K",
+    "pull": 125800,
     "tag_count": 6,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/north-mini-code-1.0",
     "popularity": 255
   },
@@ -4124,11 +4124,11 @@
     "parameters": [
       "2b"
     ],
-    "pull_str": "119.9K",
-    "pull": 119900,
+    "pull_str": "122.2K",
+    "pull": 122200,
     "tag_count": 8,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/lfm3-vl",
     "popularity": 256
   },
@@ -4140,11 +4140,11 @@
     "parameters": [
       "8b"
     ],
-    "pull_str": "114.4K",
-    "pull": 114400,
+    "pull_str": "115.6K",
+    "pull": 115600,
     "tag_count": 11,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/minicpm-v4.5",
     "popularity": 257
   },
@@ -4160,46 +4160,13 @@
       "e4b",
       "26b"
     ],
-    "pull_str": "102.4K",
-    "pull": 102400,
+    "pull_str": "107.4K",
+    "pull": 107400,
     "tag_count": 16,
     "updated": "3 weeks ago",
-    "update_date": "2026-12-05",
+    "update_date": "2026-12-06",
     "link": "https://ollama.com/library/medgemma2",
     "popularity": 258
-  },
-  "beam": {
-    "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
-    "capabilities": [
-      "tools",
-      "thinking",
-      "cloud"
-    ],
-    "parameters": [],
-    "pull_str": "101.3K",
-    "pull": 101300,
-    "tag_count": 1,
-    "updated": "2 months ago",
-    "update_date": "2026-10-26",
-    "link": "https://ollama.com/library/beam",
-    "popularity": 259
-  },
-  "pplx-decider-flash": {
-    "description": "pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B",
-    "capabilities": [
-      "vision",
-      "decision"
-    ],
-    "parameters": [
-      "4b"
-    ],
-    "pull_str": "101.2K",
-    "pull": 101200,
-    "tag_count": 3,
-    "updated": "1 month ago",
-    "update_date": "2026-11-26",
-    "link": "https://ollama.com/library/pplx-decider-flash",
-    "popularity": 260
   },
   "lfm3-audio": {
     "description": "LFM3-Audio-2B is a compact, fully featured audio model.",
@@ -4211,13 +4178,30 @@
     "parameters": [
       "2b"
     ],
-    "pull_str": "101.2K",
-    "pull": 101200,
+    "pull_str": "103.1K",
+    "pull": 103100,
     "tag_count": 7,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/lfm3-audio",
-    "popularity": 261
+    "popularity": 259
+  },
+  "pplx-decider-flash": {
+    "description": "pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B",
+    "capabilities": [
+      "vision",
+      "decision"
+    ],
+    "parameters": [
+      "4b"
+    ],
+    "pull_str": "102.9K",
+    "pull": 102900,
+    "tag_count": 3,
+    "updated": "1 month ago",
+    "update_date": "2026-11-27",
+    "link": "https://ollama.com/library/pplx-decider-flash",
+    "popularity": 260
   },
   "pplx-decider": {
     "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
@@ -4228,12 +4212,28 @@
     "parameters": [
       "27b"
     ],
-    "pull_str": "100.9K",
-    "pull": 100900,
+    "pull_str": "102.4K",
+    "pull": 102400,
     "tag_count": 4,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/pplx-decider",
+    "popularity": 261
+  },
+  "beam": {
+    "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
+    "capabilities": [
+      "tools",
+      "thinking",
+      "cloud"
+    ],
+    "parameters": [],
+    "pull_str": "102K",
+    "pull": 102000,
+    "tag_count": 1,
+    "updated": "2 months ago",
+    "update_date": "2026-10-27",
+    "link": "https://ollama.com/library/beam",
     "popularity": 262
   },
   "nemotron-3.5-super": {
@@ -4247,10 +4247,10 @@
     "parameters": [
       "120b"
     ],
-    "pull_str": "93.8K",
-    "pull": 93800,
+    "pull_str": "95.9K",
+    "pull": 95900,
     "tag_count": 8,
-    "updated": "4 days ago",
+    "updated": "5 days ago",
     "update_date": "2026-12-22",
     "link": "https://ollama.com/library/nemotron-3.5-super",
     "popularity": 263
@@ -4261,11 +4261,11 @@
       "decision"
     ],
     "parameters": [],
-    "pull_str": "89K",
-    "pull": 89000,
+    "pull_str": "91.4K",
+    "pull": 91400,
     "tag_count": 16,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/kev",
     "popularity": 264
   },
@@ -4276,11 +4276,11 @@
       "decision"
     ],
     "parameters": [],
-    "pull_str": "86K",
-    "pull": 86000,
+    "pull_str": "88.2K",
+    "pull": 88200,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/laya",
     "popularity": 265
   },
@@ -4293,11 +4293,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "80.4K",
-    "pull": 80400,
+    "pull_str": "81.2K",
+    "pull": 81200,
     "tag_count": 1,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/minimax-m3.1-flash",
     "popularity": 266
   },
@@ -4310,11 +4310,11 @@
     "parameters": [
       "8b"
     ],
-    "pull_str": "78.9K",
-    "pull": 78900,
+    "pull_str": "79.7K",
+    "pull": 79700,
     "tag_count": 15,
     "updated": "6 months ago",
-    "update_date": "2026-06-26",
+    "update_date": "2026-06-27",
     "link": "https://ollama.com/library/granite4.1-guardian",
     "popularity": 267
   },
@@ -4327,11 +4327,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "77.7K",
-    "pull": 77700,
+    "pull_str": "78.8K",
+    "pull": 78800,
     "tag_count": 1,
     "updated": "3 weeks ago",
-    "update_date": "2026-12-05",
+    "update_date": "2026-12-06",
     "link": "https://ollama.com/library/glm-5.4",
     "popularity": 268
   },
@@ -4342,11 +4342,11 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "75.1K",
-    "pull": 75100,
+    "pull_str": "76.4K",
+    "pull": 76400,
     "tag_count": 6,
     "updated": "5 months ago",
-    "update_date": "2026-07-26",
+    "update_date": "2026-07-27",
     "link": "https://ollama.com/library/laguna-xs.2",
     "popularity": 269
   },
@@ -4360,11 +4360,11 @@
     "parameters": [
       "9b"
     ],
-    "pull_str": "73.7K",
-    "pull": 73700,
+    "pull_str": "75.4K",
+    "pull": 75400,
     "tag_count": 7,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/nimble-v3",
     "popularity": 270
   },
@@ -4377,13 +4377,28 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "66.7K",
-    "pull": 66700,
+    "pull_str": "68K",
+    "pull": 68000,
     "tag_count": 1,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/kimi-k3.1-pro",
     "popularity": 271
+  },
+  "mistral-5-nano": {
+    "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "parameters": [],
+    "pull_str": "64.1K",
+    "pull": 64100,
+    "tag_count": 6,
+    "updated": "1 week ago",
+    "update_date": "2026-12-20",
+    "link": "https://ollama.com/library/mistral-5-nano",
+    "popularity": 272
   },
   "mistral-large-4": {
     "description": "Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images.",
@@ -4394,13 +4409,13 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "61.9K",
-    "pull": 61900,
+    "pull_str": "62.8K",
+    "pull": 62800,
     "tag_count": 1,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/mistral-large-4",
-    "popularity": 272
+    "popularity": 273
   },
   "flint-1.1": {
     "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
@@ -4409,27 +4424,12 @@
       "thinking"
     ],
     "parameters": [],
-    "pull_str": "58.1K",
-    "pull": 58100,
+    "pull_str": "62.1K",
+    "pull": 62100,
     "tag_count": 6,
     "updated": "3 weeks ago",
-    "update_date": "2026-12-05",
+    "update_date": "2026-12-06",
     "link": "https://ollama.com/library/flint-1.1",
-    "popularity": 273
-  },
-  "mistral-5-nano": {
-    "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "parameters": [],
-    "pull_str": "50.4K",
-    "pull": 50400,
-    "tag_count": 6,
-    "updated": "1 week ago",
-    "update_date": "2026-12-19",
-    "link": "https://ollama.com/library/mistral-5-nano",
     "popularity": 274
   },
   "nemotron-3.5-decision": {
@@ -4440,11 +4440,11 @@
     "parameters": [
       "8b"
     ],
-    "pull_str": "45.9K",
-    "pull": 45900,
+    "pull_str": "48.5K",
+    "pull": 48500,
     "tag_count": 5,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/nemotron-3.5-decision",
     "popularity": 275
   },
@@ -4457,11 +4457,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "44.6K",
-    "pull": 44600,
+    "pull_str": "45.3K",
+    "pull": 45300,
     "tag_count": 1,
     "updated": "2 months ago",
-    "update_date": "2026-10-26",
+    "update_date": "2026-10-27",
     "link": "https://ollama.com/library/muse-spark-open",
     "popularity": 276
   },
@@ -4474,11 +4474,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "37.1K",
-    "pull": 37100,
+    "pull_str": "38.6K",
+    "pull": 38600,
     "tag_count": 4,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/inkling-2-small",
     "popularity": 277
   },
@@ -4493,11 +4493,11 @@
       "9b",
       "27b"
     ],
-    "pull_str": "33K",
-    "pull": 33000,
+    "pull_str": "37.2K",
+    "pull": 37200,
     "tag_count": 20,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/molmoweb2",
     "popularity": 278
   },
@@ -4509,11 +4509,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "32.7K",
-    "pull": 32700,
+    "pull_str": "37K",
+    "pull": 37000,
     "tag_count": 7,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/clef-2",
     "popularity": 279
   },
@@ -4526,11 +4526,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "31.5K",
-    "pull": 31500,
+    "pull_str": "32.2K",
+    "pull": 32200,
     "tag_count": 1,
     "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "update_date": "2026-09-27",
     "link": "https://ollama.com/library/mimo-v2.6-flash",
     "popularity": 280
   },
@@ -4543,11 +4543,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "29.9K",
-    "pull": 29900,
+    "pull_str": "30.6K",
+    "pull": 30600,
     "tag_count": 1,
     "updated": "3 months ago",
-    "update_date": "2026-09-26",
+    "update_date": "2026-09-27",
     "link": "https://ollama.com/library/mimo-v2.6-pro",
     "popularity": 281
   },
@@ -4560,11 +4560,11 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "24.2K",
-    "pull": 24200,
+    "pull_str": "24.9K",
+    "pull": 24900,
     "tag_count": 1,
     "updated": "1 month ago",
-    "update_date": "2026-11-26",
+    "update_date": "2026-11-27",
     "link": "https://ollama.com/library/hy4",
     "popularity": 282
   },
@@ -4578,13 +4578,28 @@
     "parameters": [
       "740m"
     ],
-    "pull_str": "21.3K",
-    "pull": 21300,
+    "pull_str": "23.5K",
+    "pull": 23500,
     "tag_count": 8,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/embeddinggemma-biomed",
     "popularity": 283
+  },
+  "mistral-5-flash": {
+    "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "parameters": [],
+    "pull_str": "21.5K",
+    "pull": 21500,
+    "tag_count": 6,
+    "updated": "1 week ago",
+    "update_date": "2026-12-20",
+    "link": "https://ollama.com/library/mistral-5-flash",
+    "popularity": 284
   },
   "ergo": {
     "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
@@ -4594,27 +4609,12 @@
       "cloud"
     ],
     "parameters": [],
-    "pull_str": "20.5K",
-    "pull": 20500,
+    "pull_str": "21.3K",
+    "pull": 21300,
     "tag_count": 1,
     "updated": "3 weeks ago",
-    "update_date": "2026-12-05",
+    "update_date": "2026-12-06",
     "link": "https://ollama.com/library/ergo",
-    "popularity": 284
-  },
-  "mistral-5-flash": {
-    "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "parameters": [],
-    "pull_str": "18K",
-    "pull": 18000,
-    "tag_count": 6,
-    "updated": "1 week ago",
-    "update_date": "2026-12-19",
-    "link": "https://ollama.com/library/mistral-5-flash",
     "popularity": 285
   },
   "d3.1-nano": {
@@ -4626,11 +4626,11 @@
     "parameters": [
       "2b"
     ],
-    "pull_str": "16.3K",
-    "pull": 16300,
+    "pull_str": "18.3K",
+    "pull": 18300,
     "tag_count": 2,
     "updated": "1 week ago",
-    "update_date": "2026-12-19",
+    "update_date": "2026-12-20",
     "link": "https://ollama.com/library/d3.1-nano",
     "popularity": 286
   }
